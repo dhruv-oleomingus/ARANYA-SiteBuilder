@@ -1,4 +1,4 @@
-
+```
 ARANYA-SiteBuilder/
 ├── site/                 : the static website
 │   ├── index.html
@@ -12,7 +12,7 @@ ARANYA-SiteBuilder/
 └── Start Editor.command  : double-click on a Mac to launch the editor
 ```
 
-## Opening the editor
+Opening the editor
 
 **Option A: local server (works in any browser).**
 Double-click **Start Editor.command**, or in Terminal:
