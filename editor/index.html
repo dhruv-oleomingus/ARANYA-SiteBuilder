@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%23111%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Georgia,serif%22 font-weight=%22900%22 font-size=%2220%22 text-anchor=%22middle%22 fill=%22%23fff%22%3Ea%3C/text%3E%3C/svg%3E">
+  <title>aranyā — Site Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><b>ARANYĀ</b><span>SITE BUILDER</span></div>
+    <div class="conn" id="conn"></div>
+    <div class="spacer"></div>
+    <div class="seg" id="devices" role="group" aria-label="Preview size">
+      <button data-dev="desktop" class="on" title="Desktop preview">Desktop</button>
+      <button data-dev="tablet" title="Tablet preview">Tablet</button>
+      <button data-dev="phone" title="Phone preview">Phone</button>
+    </div>
+    <button class="btn ghost" id="undoBtn" title="Undo (⌘Z)">Undo</button>
+    <button class="btn ghost" id="redoBtn" title="Redo (⇧⌘Z)">Redo</button>
+    <div class="menu-wrap">
+      <button class="btn ghost" id="moreBtn" aria-haspopup="true">More ▾</button>
+      <div class="menu" id="moreMenu" hidden>
+        <button data-act="open-site">Open site in new tab</button>
+        <button data-act="reload">Reload content from disk</button>
+        <hr>
+        <button data-act="export-json">Download site.json</button>
+        <button data-act="export-js">Download content.js</button>
+        <button data-act="import">Import site.json…</button>
+        <hr>
+        <button data-act="help">How saving works</button>
+      </div>
+    </div>
+    <button class="btn primary" id="saveBtn" title="Save (⌘S)">Save</button>
+  </header>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <div class="app">
+    <aside class="side" id="side"></aside>
+    <section class="form" id="form"></section>
+    <div class="gutter" id="gutter" title="Drag to resize"></div>
+    <section class="preview" id="previewPane">
+      <div class="pv-bar"><span id="pvRoute">#/projects</span><span class="pv-hint">Double-click any block in the preview to edit it</span></div>
+      <div class="pv-stage" id="pvStage"><iframe id="preview" title="Site preview" src="../site/index.html?preview=1#/projects"></iframe></div>
+    </section>
+  </div>
+
+  <input type="file" id="importInput" accept=".json,application/json" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog"></dialog>
+
+  <!-- Fallback: lets the editor open the current content even without the server or a connected folder. -->
+  <script src="../site/content/content.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

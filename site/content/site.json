@@ -1,0 +1,2612 @@
+{
+  "version": 1,
+  "settings": {
+    "siteTitle": "aranyā",
+    "logoText": "aranyā",
+    "logo": {
+      "src": ""
+    },
+    "logoMark": {
+      "src": "",
+      "color": "#e6e6e6",
+      "ratio": "1:1"
+    },
+    "home": "projects",
+    "nav": [
+      {
+        "label": "Ethos",
+        "route": "#/ethos"
+      },
+      {
+        "label": "Services",
+        "route": "#/services"
+      },
+      {
+        "label": "Projects",
+        "route": "#/projects"
+      },
+      {
+        "label": "Connect",
+        "route": "#/connect"
+      },
+      {
+        "label": "Intersections",
+        "url": "https://example.com",
+        "external": true
+      }
+    ],
+    "studio": {
+      "locations": [
+        {
+          "name": "Valsad",
+          "address": "Behind Krishna Prem, Tighra Village Road,\nPardi, Valsad Gujarat-396 185, India",
+          "mapUrl": "https://maps.google.com/?q=Pardi+Valsad"
+        },
+        {
+          "name": "Mumbai",
+          "address": "Behind Krishna Prem, Tighra Village Road,\nPardi, Valsad Gujarat-396 185, India",
+          "mapUrl": "https://maps.google.com/?q=Mumbai"
+        }
+      ],
+      "email": "info.aranyadesign@gmail.com",
+      "phones": [
+        "+91 1234567899",
+        "+91 1234567899"
+      ],
+      "whatsapp": "+91 1234567899",
+      "hours": [
+        "Monday–Friday",
+        "9:30 AM – 7:30 PM IST"
+      ],
+      "socials": {
+        "instagram": {
+          "handle": "@aranya.design",
+          "url": "https://instagram.com/aranya.design"
+        },
+        "linkedin": "https://linkedin.com",
+        "facebook": "https://facebook.com"
+      }
+    },
+    "copyright": "2026 aranyā . All rights reserved."
+  },
+  "pages": {
+    "projects": {
+      "title": "Projects",
+      "subtitle": "Crafting spaces that are aesthetically compelling and ecologically meaningful",
+      "sortLabel": "Sort By :",
+      "filterGroups": [
+        {
+          "name": "Typology",
+          "tags": [
+            "Wild",
+            "Entangled",
+            "Rooted"
+          ]
+        },
+        {
+          "name": "Disciplines",
+          "tags": [
+            "Landscape",
+            "Architecture",
+            "Interiors",
+            "Urban Design",
+            "Product",
+            "Research"
+          ]
+        }
+      ]
+    },
+    "ethos": {
+      "defaultTab": "process",
+      "tabs": [
+        {
+          "id": "about",
+          "label": "About aranyā",
+          "blocks": [
+            {
+              "id": "b-01e",
+              "type": "text",
+              "style": "lead",
+              "body": "aranyā is a landscape, urban and architectural design studio rooted in ecological sensitivity — creating context-responsive spaces that foster community, resilience and harmonious coexistence.",
+              "column": "full",
+              "span": 12
+            },
+            {
+              "id": "b-01f",
+              "type": "images",
+              "heading": "The studio",
+              "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+              "textPos": "left",
+              "textWidth": 4,
+              "layout": "row",
+              "gap": 10,
+              "images": [
+                {
+                  "src": "",
+                  "color": "#a5a58d",
+                  "ratio": "4:3"
+                },
+                {
+                  "src": "",
+                  "color": "#6b705c",
+                  "ratio": "3:4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ethos",
+          "label": "Ethos",
+          "blocks": [
+            {
+              "id": "b-01g",
+              "type": "text",
+              "style": "lead",
+              "body": "We see landscapes as living systems. Our work begins with listening to a place — its ecology, its people and its histories — and grows from there.",
+              "column": "full",
+              "span": 12
+            },
+            {
+              "id": "b-01h",
+              "type": "cards",
+              "columns": 3,
+              "ratio": "4:3",
+              "cards": [
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#7d8f69",
+                    "ratio": "4:3"
+                  },
+                  "eyebrow": "01",
+                  "title": "Wild",
+                  "sub": "Letting ecology lead"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#b08968",
+                    "ratio": "4:3"
+                  },
+                  "eyebrow": "02",
+                  "title": "Entangled",
+                  "sub": "People, place and process"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#6b705c",
+                    "ratio": "4:3"
+                  },
+                  "eyebrow": "03",
+                  "title": "Rooted",
+                  "sub": "Material and memory"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "process",
+          "label": "Process",
+          "blocks": [
+            {
+              "id": "b-01i",
+              "type": "text",
+              "style": "lead",
+              "column": "full",
+              "span": 12,
+              "body": "At aranya, the process of shaping a landscape begins with listening to the place. We observe its natural systems, cultural contexts and the relationships between people and their environment. Through research, dialogue and collaboration, we uncover possibilities that inform a shared vision. Ideas gradually take shape through spatial exploration, material choices and ecological strategies, evolving into thoughtful design interventions. Working alongside consultants, craftspeople and communities, we translate these ideas into built environments. Yet, our work does not end with construction. We see landscapes as living, changing systems that continue to grow, adapt and evolve with time."
+            },
+            {
+              "id": "b-01j",
+              "type": "process",
+              "steps": [
+                {
+                  "label": "Measure and\nAnalyze",
+                  "icon": {
+                    "src": "",
+                    "color": "#e4e8dc",
+                    "ratio": "4:3"
+                  }
+                },
+                {
+                  "label": "Explore and\nConceptualize",
+                  "icon": {
+                    "src": "",
+                    "color": "#dfe4d4",
+                    "ratio": "4:3"
+                  }
+                },
+                {
+                  "label": "Imagine and\nDesign",
+                  "icon": {
+                    "src": "",
+                    "color": "#e6eadf",
+                    "ratio": "4:3"
+                  }
+                },
+                {
+                  "label": "Details and\nStructure",
+                  "icon": {
+                    "src": "",
+                    "color": "#e2e2dc",
+                    "ratio": "4:3"
+                  }
+                },
+                {
+                  "label": "Build and\nGrow",
+                  "icon": {
+                    "src": "",
+                    "color": "#e4e6de",
+                    "ratio": "4:3"
+                  }
+                },
+                {
+                  "label": "Nurture and\nMonitor",
+                  "icon": {
+                    "src": "",
+                    "color": "#dde4d2",
+                    "ratio": "4:3"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-01k",
+              "type": "cards",
+              "columns": 3,
+              "ratio": "3:3.9",
+              "gapBefore": 110,
+              "cards": [
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#c9c2b5",
+                    "ratio": "3:3.9"
+                  },
+                  "eyebrow": "01 | Measure and Analyze",
+                  "title": "Reading the place",
+                  "sub": "Site , ecology and context"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#d9d1c7",
+                    "ratio": "3:3.9"
+                  },
+                  "eyebrow": "02 | Explore and Conceptualize",
+                  "title": "Discovering possibilities",
+                  "sub": "Research , ideation and co-design"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#d8b9a0",
+                    "ratio": "3:3.9"
+                  },
+                  "eyebrow": "03 | Imagine and Design",
+                  "title": "Shaping the vision",
+                  "sub": "Concept design and spatial strategies"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#e7e5e0",
+                    "ratio": "3:3.9"
+                  },
+                  "eyebrow": "04 | Details and Structure",
+                  "title": "Developing the design",
+                  "sub": "Design development and technical resolution"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#8c9a78",
+                    "ratio": "3:3.9"
+                  },
+                  "eyebrow": "05 | Build and Grow",
+                  "title": "Making the landscape",
+                  "sub": "Execution and coordination"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#6f8f55",
+                    "ratio": "3:3.9"
+                  },
+                  "eyebrow": "06 | Nurture and Monitor",
+                  "title": "Growing together",
+                  "sub": "Stewardship and evolution"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "team",
+          "label": "Team",
+          "blocks": [
+            {
+              "id": "b-01l",
+              "type": "cards",
+              "columns": 3,
+              "ratio": "4:5",
+              "cards": [
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#c9b79c",
+                    "ratio": "4:5"
+                  },
+                  "eyebrow": "Founder",
+                  "title": "Name Surname",
+                  "sub": "Landscape architect"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#a5a58d",
+                    "ratio": "4:5"
+                  },
+                  "eyebrow": "Partner",
+                  "title": "Name Surname",
+                  "sub": "Architect"
+                },
+                {
+                  "image": {
+                    "src": "",
+                    "color": "#cb997e",
+                    "ratio": "4:5"
+                  },
+                  "eyebrow": "Associate",
+                  "title": "Name Surname",
+                  "sub": "Urban designer"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Services",
+      "intro": "A multi-disciplinary service stack from concept to coordination.",
+      "items": [
+        {
+          "title": "Urban Design and Planning",
+          "text": "We develop context-responsive urban strategies that shape inclusive, connected and sustainable environments.",
+          "image": {
+            "src": "",
+            "color": "#b9c3a8",
+            "ratio": "16:9"
+          }
+        },
+        {
+          "title": "Landscape Design",
+          "text": "We design landscapes that respond to their ecological, cultural and spatial contexts.",
+          "image": {
+            "src": "",
+            "color": "#5f7f4f",
+            "ratio": "16:9"
+          }
+        },
+        {
+          "title": "Architectural Design",
+          "text": "Our designs respond to their surroundings while exploring the relationship between built form, people and nature.",
+          "image": {
+            "src": "",
+            "color": "#8a6a4f",
+            "ratio": "16:9"
+          }
+        },
+        {
+          "title": "Site Selection",
+          "text": "We evaluate land through a comprehensive understanding of its physical, ecological and contextual characteristics.",
+          "image": {
+            "src": "",
+            "color": "#b8b8b8",
+            "ratio": "16:9"
+          }
+        },
+        {
+          "title": "Interior Design",
+          "text": "Our designs bring together function and aesthetics to establish cohesive spaces that respond to the needs of their users.",
+          "image": {
+            "src": "",
+            "color": "#9c6644",
+            "ratio": "16:9"
+          }
+        },
+        {
+          "title": "Product Design",
+          "text": "We explore the intersection of form, function and material to develop thoughtful objects and products.",
+          "image": {
+            "src": "",
+            "color": "#c7b9a3",
+            "ratio": "16:9"
+          }
+        }
+      ]
+    },
+    "connect": {
+      "eyebrow": "Connect with us",
+      "title": "Start a Conversation",
+      "intro": "Start a conversation with us , regarding your landscape , urban design , architecture or interior project .",
+      "reasons": [
+        "New project enquiry",
+        "Collaboration",
+        "Careers & internships",
+        "Press",
+        "Something else"
+      ],
+      "projectTypes": [
+        "Landscape",
+        "Urban design",
+        "Architecture",
+        "Interiors",
+        "Product",
+        "Research"
+      ],
+      "maxChars": 400,
+      "submitLabel": "Send Enquiry",
+      "formEndpoint": "",
+      "recipient": "",
+      "successMessage": "Thank you — we will be in touch soon."
+    }
+  },
+  "projects": [
+    {
+      "id": "p-lohtse",
+      "slug": "lohtse",
+      "title": "Lohtse",
+      "category": "Interiors",
+      "location": "Juhu, Mumbai",
+      "year": "2025",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#b07a52"
+      },
+      "hero": {
+        "src": "",
+        "color": "#b07a52",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Juhu, Mumbai"
+        },
+        {
+          "label": "Typology",
+          "value": "INTERIORS"
+        },
+        {
+          "label": "Area",
+          "value": "1200 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Interiors"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-017",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "textGap": 1,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#9c6644",
+              "ratio": "2:3",
+              "caption": "Entry screen"
+            },
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "2:3",
+              "caption": "Jaali detail"
+            },
+            {
+              "src": "",
+              "color": "#7f5539",
+              "ratio": "2:3",
+              "caption": "Threshold"
+            }
+          ]
+        },
+        {
+          "id": "b-018",
+          "type": "illustration",
+          "title": "Long section",
+          "anchor": "section",
+          "image": {
+            "src": "",
+            "color": "#f4f1ec",
+            "ratio": "7:2"
+          },
+          "illWidth": 52,
+          "background": "#d4d4d4",
+          "markers": "touch",
+          "popupScale": 84,
+          "maxPopupImages": 2,
+          "hotspots": [
+            {
+              "id": "h1",
+              "title": "The Study",
+              "text": "A minimalist kitchen counter featuring a seamless countertop, integrated sink and modular storage. Fluted end panels add texture, while precise joinery and clean lines create a refined, functional workspace.",
+              "x": 20,
+              "y": 10,
+              "w": 19,
+              "h": 80,
+              "side": "auto",
+              "action": "carousel",
+              "images": [
+                {
+                  "src": "",
+                  "color": "#a47148",
+                  "ratio": "3:4",
+                  "caption": "The study — reading corner"
+                },
+                {
+                  "src": "",
+                  "color": "#c9a27e",
+                  "ratio": "3:4",
+                  "caption": "Window seat"
+                },
+                {
+                  "src": "",
+                  "color": "#8c5a3c",
+                  "ratio": "4:3",
+                  "caption": "Wall of woven baskets"
+                }
+              ]
+            },
+            {
+              "id": "h2",
+              "title": "Bookshelf",
+              "text": "A minimalist kitchen counter featuring a seamless countertop, integrated sink and modular storage. Fluted end panels add texture, while precise joinery and clean lines create a refined, functional workspace.",
+              "x": 39,
+              "y": 10,
+              "w": 17,
+              "h": 80,
+              "side": "auto",
+              "action": "scroll",
+              "target": "b-015",
+              "images": [
+                {
+                  "src": "",
+                  "color": "#d8d2c4",
+                  "ratio": "4:5",
+                  "caption": "Bookshelf sketch"
+                }
+              ]
+            },
+            {
+              "id": "h3",
+              "title": "Kitchen Counter",
+              "text": "A minimalist kitchen counter featuring a seamless countertop, integrated sink and modular storage. Fluted end panels add texture, while precise joinery and clean lines create a refined, functional workspace.",
+              "x": 75,
+              "y": 10,
+              "w": 24,
+              "h": 80,
+              "side": "auto",
+              "action": "scroll",
+              "target": "b-016",
+              "images": [
+                {
+                  "src": "",
+                  "color": "#efe9df",
+                  "ratio": "6:5",
+                  "caption": "Kitchen counter axonometric"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-019",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 2,
+          "textGap": 0,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b5835a",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#9a6b47",
+              "ratio": "5:3.5"
+            }
+          ]
+        },
+        {
+          "id": "b-016",
+          "anchor": "kitchen",
+          "type": "images",
+          "heading": "Kitchen Counter",
+          "body": "A minimalist kitchen counter featuring a seamless countertop, integrated sink and modular storage. Fluted end panels add texture, while precise joinery and clean lines create a refined, functional workspace.",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 28,
+          "images": [
+            {
+              "src": "",
+              "color": "#cdbba5",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#9e9e98",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#d7d3cc",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-01a",
+          "type": "drawing",
+          "heading": "Plan",
+          "body": "Technical drawings sit on a clean sheet so linework stays crisp. Click to enlarge.",
+          "textPos": "right",
+          "textWidth": 3,
+          "image": {
+            "src": "",
+            "color": "#f4f2ee",
+            "ratio": "16:9",
+            "caption": "Ground floor plan, 1:100"
+          },
+          "background": "#ffffff",
+          "frame": true,
+          "padding": 24,
+          "zoom": true
+        },
+        {
+          "id": "b-015",
+          "anchor": "bookshelf",
+          "type": "carousel",
+          "heading": "Bookshelf",
+          "body": "A carousel of images — swipe on phones, arrows on desktop, click any image to open it full screen.",
+          "textPos": "top",
+          "height": 460,
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#d8d2c4",
+              "ratio": "4:5"
+            },
+            {
+              "src": "",
+              "color": "#b9a58a",
+              "ratio": "3:4"
+            },
+            {
+              "src": "",
+              "color": "#8b7158",
+              "ratio": "4:3"
+            },
+            {
+              "src": "",
+              "color": "#c7b9a3",
+              "ratio": "4:5"
+            },
+            {
+              "src": "",
+              "color": "#a28f78",
+              "ratio": "1:1"
+            }
+          ]
+        },
+        {
+          "id": "b-01b",
+          "type": "video",
+          "heading": "Walkthrough",
+          "body": "Video blocks accept an uploaded file (mp4/webm) or a YouTube / Vimeo link.",
+          "textPos": "left",
+          "textWidth": 4,
+          "video": {
+            "src": "",
+            "color": "#4a4a44",
+            "ratio": "16:9",
+            "autoplay": false,
+            "loop": false,
+            "controls": true,
+            "caption": ""
+          }
+        },
+        {
+          "id": "b-01c",
+          "type": "audio",
+          "heading": "Sound of the site",
+          "body": "Field recordings and interviews can live alongside the images.",
+          "textPos": "left",
+          "textWidth": 4,
+          "audio": {
+            "src": "",
+            "title": "Morning, Juhu — field recording",
+            "subtitle": "3:12",
+            "cover": {
+              "src": "",
+              "color": "#7d8f69"
+            }
+          }
+        },
+        {
+          "id": "b-01d",
+          "type": "text",
+          "heading": "Closing note",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+          "column": "left",
+          "span": 6,
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "p-mirabel-house",
+      "slug": "mirabel-house",
+      "title": "Mirabel House",
+      "category": "Landscape",
+      "location": "San Francisco, CA",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#8a6a4f"
+      },
+      "hero": {
+        "src": "",
+        "color": "#8a6a4f",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "San Francisco, CA"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "2.4 ACRES"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Landscape",
+          "Architecture"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-003",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#8a6a4f",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-004",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-banyan-courtyard",
+      "slug": "banyan-courtyard",
+      "title": "Banyan Courtyard",
+      "category": "Landscape",
+      "location": "Pardi, Valsad",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#6f7d55"
+      },
+      "hero": {
+        "src": "",
+        "color": "#6f7d55",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Pardi, Valsad"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "6,500 SQ.M"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-005",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#6f7d55",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-006",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-temple-precinct",
+      "slug": "temple-precinct",
+      "title": "Temple Precinct",
+      "category": "Urban Design",
+      "location": "Somnath, Gujarat",
+      "year": "2023",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#9a8873"
+      },
+      "hero": {
+        "src": "",
+        "color": "#9a8873",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Somnath, Gujarat"
+        },
+        {
+          "label": "Typology",
+          "value": "URBAN DESIGN"
+        },
+        {
+          "label": "Area",
+          "value": "800 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Urban Design"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-007",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#9a8873",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-008",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-terrace-garden",
+      "slug": "terrace-garden",
+      "title": "Terrace Garden",
+      "category": "Landscape",
+      "location": "Bandra, Mumbai",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#7f9b6b"
+      },
+      "hero": {
+        "src": "",
+        "color": "#7f9b6b",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Bandra, Mumbai"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "14 HA"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-009",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#7f9b6b",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00a",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-stone-circle-plaza",
+      "slug": "stone-circle-plaza",
+      "title": "Stone Circle Plaza",
+      "category": "Landscape",
+      "location": "Surat, Gujarat",
+      "year": "2023",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#a39a86"
+      },
+      "hero": {
+        "src": "",
+        "color": "#a39a86",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Surat, Gujarat"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "1200 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild",
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Landscape",
+          "Urban Design"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00b",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#a39a86",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00c",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-riverside-walk",
+      "slug": "riverside-walk",
+      "title": "Riverside Walk",
+      "category": "Urban Design",
+      "location": "Valsad, Gujarat",
+      "year": "2022",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#5f7f6a"
+      },
+      "hero": {
+        "src": "",
+        "color": "#5f7f6a",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Valsad, Gujarat"
+        },
+        {
+          "label": "Typology",
+          "value": "URBAN DESIGN"
+        },
+        {
+          "label": "Area",
+          "value": "2.4 ACRES"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Urban Design",
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00d",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#5f7f6a",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00e",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-garden-room",
+      "slug": "garden-room",
+      "title": "Garden Room",
+      "category": "Architecture",
+      "location": "Alibaug",
+      "year": "2023",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#6e8a4e"
+      },
+      "hero": {
+        "src": "",
+        "color": "#6e8a4e",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Alibaug"
+        },
+        {
+          "label": "Typology",
+          "value": "ARCHITECTURE"
+        },
+        {
+          "label": "Area",
+          "value": "6,500 SQ.M"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Architecture"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00f",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#6e8a4e",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00g",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-hexagon-studio",
+      "slug": "hexagon-studio",
+      "title": "Hexagon Studio",
+      "category": "Interiors",
+      "location": "Lower Parel, Mumbai",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#c4b49a"
+      },
+      "hero": {
+        "src": "",
+        "color": "#c4b49a",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Lower Parel, Mumbai"
+        },
+        {
+          "label": "Typology",
+          "value": "INTERIORS"
+        },
+        {
+          "label": "Area",
+          "value": "800 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Interiors"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00h",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#c4b49a",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00i",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-glasshouse-pavilion",
+      "slug": "glasshouse-pavilion",
+      "title": "Glasshouse Pavilion",
+      "category": "Architecture",
+      "location": "Pune",
+      "year": "2025",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#9fb3a6"
+      },
+      "hero": {
+        "src": "",
+        "color": "#9fb3a6",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Pune"
+        },
+        {
+          "label": "Typology",
+          "value": "ARCHITECTURE"
+        },
+        {
+          "label": "Area",
+          "value": "14 HA"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Architecture",
+          "Product"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00j",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#9fb3a6",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00k",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-paravartan-wetland-journal",
+      "slug": "paravartan-wetland-journal",
+      "title": "Paravartan — Wetland Journal",
+      "category": "Research",
+      "location": "Narmada Estuary",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#9aa9b3"
+      },
+      "hero": {
+        "src": "",
+        "color": "#9aa9b3",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Narmada Estuary"
+        },
+        {
+          "label": "Typology",
+          "value": "RESEARCH"
+        },
+        {
+          "label": "Area",
+          "value": "1200 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Research"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00l",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#9aa9b3",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00m",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-lotus-field",
+      "slug": "lotus-field",
+      "title": "Lotus Field",
+      "category": "Research",
+      "location": "Bharuch, Gujarat",
+      "year": "2023",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#7e8f73"
+      },
+      "hero": {
+        "src": "",
+        "color": "#7e8f73",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Bharuch, Gujarat"
+        },
+        {
+          "label": "Typology",
+          "value": "RESEARCH"
+        },
+        {
+          "label": "Area",
+          "value": "2.4 ACRES"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Research",
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00n",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#7e8f73",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00o",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-teak-cabinet",
+      "slug": "teak-cabinet",
+      "title": "Teak Cabinet",
+      "category": "Product",
+      "location": "Studio edition",
+      "year": "2025",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#8b5e3c"
+      },
+      "hero": {
+        "src": "",
+        "color": "#8b5e3c",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Studio edition"
+        },
+        {
+          "label": "Typology",
+          "value": "PRODUCT"
+        },
+        {
+          "label": "Area",
+          "value": "6,500 SQ.M"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Product"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00p",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#8b5e3c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00q",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-interpretation-trail",
+      "slug": "interpretation-trail",
+      "title": "Interpretation Trail",
+      "category": "Urban Design",
+      "location": "Daman",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#b4a37f"
+      },
+      "hero": {
+        "src": "",
+        "color": "#b4a37f",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Daman"
+        },
+        {
+          "label": "Typology",
+          "value": "URBAN DESIGN"
+        },
+        {
+          "label": "Area",
+          "value": "800 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Urban Design",
+          "Research"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00r",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b4a37f",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00s",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-forest-path",
+      "slug": "forest-path",
+      "title": "Forest Path",
+      "category": "Landscape",
+      "location": "Dharampur",
+      "year": "2022",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#5c6b45"
+      },
+      "hero": {
+        "src": "",
+        "color": "#5c6b45",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Dharampur"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "14 HA"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00t",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#5c6b45",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00u",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-roof-detail-study",
+      "slug": "roof-detail-study",
+      "title": "Roof Detail Study",
+      "category": "Architecture",
+      "location": "Valsad",
+      "year": "2023",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#bdbdb5"
+      },
+      "hero": {
+        "src": "",
+        "color": "#bdbdb5",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Valsad"
+        },
+        {
+          "label": "Typology",
+          "value": "ARCHITECTURE"
+        },
+        {
+          "label": "Area",
+          "value": "1200 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Architecture"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00v",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#bdbdb5",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00w",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-laterite-house",
+      "slug": "laterite-house",
+      "title": "Laterite House",
+      "category": "Architecture",
+      "location": "Goa",
+      "year": "2024",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#a5643f"
+      },
+      "hero": {
+        "src": "",
+        "color": "#a5643f",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Goa"
+        },
+        {
+          "label": "Typology",
+          "value": "ARCHITECTURE"
+        },
+        {
+          "label": "Area",
+          "value": "2.4 ACRES"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Architecture",
+          "Interiors"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00x",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#a5643f",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00y",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-monsoon-garden",
+      "slug": "monsoon-garden",
+      "title": "Monsoon Garden",
+      "category": "Landscape",
+      "location": "Lonavala",
+      "year": "2025",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#6a8f72"
+      },
+      "hero": {
+        "src": "",
+        "color": "#6a8f72",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Lonavala"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "6,500 SQ.M"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild",
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00z",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#6a8f72",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-010",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-coastal-grove",
+      "slug": "coastal-grove",
+      "title": "Coastal Grove",
+      "category": "Landscape",
+      "location": "Tithal Beach",
+      "year": "2023",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#87a08a"
+      },
+      "hero": {
+        "src": "",
+        "color": "#87a08a",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Tithal Beach"
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": "800 SQ.FT"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-011",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#87a08a",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-012",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-seed-library",
+      "slug": "seed-library",
+      "title": "Seed Library",
+      "category": "Research",
+      "location": "Pardi",
+      "year": "2025",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#c2a86e"
+      },
+      "hero": {
+        "src": "",
+        "color": "#c2a86e",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": "Pardi"
+        },
+        {
+          "label": "Typology",
+          "value": "RESEARCH"
+        },
+        {
+          "label": "Area",
+          "value": "14 HA"
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Research",
+          "Product"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-013",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#c2a86e",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-014",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

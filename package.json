@@ -1,0 +1,11 @@
+{
+  "name": "aranya-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "aranyā website and browser-based site builder",
+  "scripts": {
+    "start": "node server.js",
+    "lan": "node server.js --lan"
+  },
+  "engines": { "node": ">=18" }
+}

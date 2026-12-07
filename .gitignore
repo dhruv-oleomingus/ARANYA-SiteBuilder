@@ -1,0 +1,4 @@
+.DS_Store
+site/content/.backups/
+node_modules/
+_frames_tmp/
