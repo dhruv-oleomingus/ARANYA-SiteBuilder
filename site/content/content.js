@@ -32,7 +32,7 @@ window.ARANYA_CONTENT = {
       },
       {
         "label": "Intersections",
-        "url": "https://example.com",
+        "url": "",
         "external": true
       }
     ],
@@ -720,7 +720,7 @@ window.ARANYA_CONTENT = {
       "subtitle": "",
       "hidden": false,
       "tile": {
-        "w": 2,
+        "w": 1,
         "h": 1
       },
       "thumb": {
