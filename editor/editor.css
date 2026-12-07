@@ -245,12 +245,10 @@ body.resizing iframe { pointer-events: none; }
 .hse-form > div:first-child b { font-size: 12.5px; font-weight: 600; }
 
 /* ------------------------------------------------------------------ index planner */
-.planner { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; grid-auto-flow: dense; background: var(--ink); border: var(--line); }
+.planner { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; grid-auto-flow: dense; background: var(--white); border: var(--line); padding: 1px; }
+.planner .pt { outline: 1px solid var(--ink); }
 .planner .pt { position: relative; aspect-ratio: 1; overflow: hidden; cursor: grab; background-size: cover; background-position: center; filter: grayscale(1); }
 .planner .pt:hover { filter: none; }
-.planner .pt.w2 { grid-column: span 2; aspect-ratio: 2 / 1; }
-.planner .pt.h2 { grid-row: span 2; aspect-ratio: 1 / 2; }
-.planner .pt.w2.h2 { aspect-ratio: 1; }
 .planner .pt span { position: absolute; left: 0; right: 0; bottom: 0; font-size: 10px; color: var(--ink); background: var(--white); border-top: var(--line); padding: 0 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .planner .pt.hid span { color: var(--grey); text-decoration: line-through; }
 .planner .pt.over { outline: 2px solid var(--white); outline-offset: -3px; }

@@ -49,6 +49,8 @@
       return "<p>" + inline(p.trim()).replace(/\n/g, "<br>") + "</p>";
     }).join("");
   }
+  /* [start, span] on a 12-column grid → inline style */
+  function colStyle(c) { return c && c.length === 2 ? "grid-column:" + (+c[0]) + " / span " + (+c[1]) + ";" : ""; }
   function slugify(s) { return String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
   function src(u) { if (!u) return ""; return MEDIA[u] || u; }
 
@@ -152,7 +154,7 @@
     else if (r[0] === "project" && r[2]) setTimeout(function () { scrollToBlock(r[2], true); }, 60);
     else if (!sameRoute) { window.scrollTo(0, 0); main.classList.remove("fade-in"); void main.offsetWidth; main.classList.add("fade-in"); }
     lastRoute = key;
-    if (PREVIEW) post({ type: "aranya:route", route: "#/" + r.join("/") });
+    if (PREVIEW) { post({ type: "aranya:route", route: "#/" + r.join("/") }); Sizer.afterRender(r); }
   }
 
   /* ---------------------------------------------------------------- header / footer */
@@ -219,8 +221,9 @@
     var tiles = projects().map(function (p) {
       var thumb = (p.thumb && (p.thumb.src || p.thumb.color)) ? p.thumb : (p.hero || {});
       var t = p.tile || {};
-      var cls = "tile" + (t.w === 2 ? " w2" : "") + (t.h === 2 ? " h2" : "");
-      return '<a class="' + cls + '" href="#/project/' + esc(p.slug) + '" data-slug="' + esc(p.slug) + '">' +
+      var tw = Math.max(1, Math.min(3, +t.w || 1)), th = Math.max(1, Math.min(3, +t.h || 1));
+      var cls = "tile tw" + tw + " th" + th;
+      return '<a class="' + cls + '" style="--tw:' + tw + ";--th:" + th + '" href="#/project/' + esc(p.slug) + '" data-slug="' + esc(p.slug) + '" data-sz="tile" data-sz-id="' + esc(p.slug) + '" data-sz-h="se">' +
         ph({ src: thumb.src, color: thumb.color || autoColor(p.slug), fit: "cover", ratio: "1:1", alt: p.title }, { cls: "" }) +
         '<div class="tile-info">' +
         (p.category ? '<div class="cat">' + esc(p.category) + "</div>" : "") +
@@ -281,9 +284,10 @@
     if (!p) return '<div class="wrap notfound"><p>That project could not be found.</p><p><a href="#/projects">Back to all projects</a></p></div>';
     var meta = (p.meta || []).filter(function (m) { return m.label || m.value; });
     var hero = p.hero || {};
+    var hc = p.heroCols || {};
     var heroHtml = '<section class="wrap proj-hero"><div class="grid12">' +
-      '<div class="hero-media' + (hero.src ? " zoomable" : "") + '" data-zoom-src="hero">' + ph(hero, { ratio: "16:10.4", seed: p.slug, eager: true }) + "</div>" +
-      '<div class="hero-info"><h1 class="proj-title">' + esc(p.title) + "</h1>" +
+      '<div class="hero-media' + (hero.src ? " zoomable" : "") + '" data-zoom-src="hero" data-sz="hero-media" data-sz-id="' + esc(p.slug) + '" data-sz-h="w e s" style="' + colStyle(hc.media) + '">' + ph(hero, { ratio: "16:10.4", seed: p.slug, eager: true }) + "</div>" +
+      '<div class="hero-info" data-sz="hero-info" data-sz-id="' + esc(p.slug) + '" data-sz-h="w e" style="' + colStyle(hc.info) + '"><h1 class="proj-title">' + esc(p.title) + "</h1>" +
       (p.subtitle ? '<p class="proj-sub">' + esc(p.subtitle) + "</p>" : "") +
       (meta.length ? '<dl class="meta" style="--meta-cols:' + Math.min(3, meta.length) + '">' + meta.map(function (m) {
         return "<div><dt>" + esc(m.label) + "</dt><dd>" + esc(m.value) + "</dd></div>";
@@ -307,7 +311,12 @@
       if (!fn) return "";
       var w = b.width || (b.type === "illustration" ? "full" : "wide");
       var style = b.gapBefore != null && b.gapBefore !== "" ? ' style="--gap:' + (+b.gapBefore) + 'px"' : "";
-      return '<section class="block b-' + b.type + " w-" + w + '" id="' + esc(blockId(b)) + '" data-block="' + esc(b.id) + '"' + style + ">" + fn(b, seed) + "</section>";
+      var inner = fn(b, seed);
+      if (b.type !== "illustration") {
+        // every block sits in a box on the page grid, so it can be narrowed / shifted with handles
+        inner = '<div class="wrap bx-wrap"><div class="grid12"><div class="bx" data-sz="block" data-sz-id="' + esc(b.id) + '" data-sz-h="' + (b.type === "spacer" ? "n w e s" : "n w e") + '" style="' + colStyle(b.box) + '">' + inner + "</div></div></div>";
+      }
+      return '<section class="block b-' + b.type + " w-" + w + '" id="' + esc(blockId(b)) + '" data-block="' + esc(b.id) + '"' + style + ">" + inner + "</section>";
     }).join("");
   }
 
@@ -323,14 +332,16 @@
     var tw = Math.max(2, Math.min(8, +b.textWidth || 4));
     var tg = b.textGap != null ? +b.textGap : 1;
     var cls = "grid12 media-row text-" + pos + (b.valign ? " v-" + b.valign : "");
+    var pin = (b.sideCol || b.mainCol) && (pos === "left" || pos === "right") ? "grid-row:1;" : "";
     return '<div class="wrap"><div class="' + cls + '" style="--tw:' + tw + ";--tg:" + tg + '">' +
-      (txt ? '<div class="side">' + txt + "</div>" : "") + '<div class="main">' + mainHtml + "</div></div></div>";
+      (txt ? '<div class="side" data-sz="side" data-sz-id="' + esc(b.id) + '" data-sz-h="w e" style="' + pin + colStyle(b.sideCol) + '">' + txt + "</div>" : "") +
+      '<div class="main" data-sz="main" data-sz-id="' + esc(b.id) + '" data-sz-h="w e" style="' + (txt ? pin : "") + colStyle(b.mainCol) + '">' + mainHtml + "</div></div></div>";
   }
 
   function figure(m, i, group, seed, opt) {
     opt = opt || {};
     var r = ratioNum(m, opt.ratio);
-    return '<figure class="zoomable" data-group="' + group + '" data-idx="' + i + '" style="--r:' + r.toFixed(4) + '">' +
+    return '<figure class="zoomable" data-group="' + group + '" data-idx="' + i + '" data-sz="fig" data-sz-id="' + esc(group) + '" data-sz-sub="' + i + '" data-sz-h="s" style="--r:' + r.toFixed(4) + '">' +
       ph(m, { ratio: opt.ratio, seed: seed + i }) + (m.caption && opt.captions !== false ? '<figcaption class="caption">' + esc(m.caption) + "</figcaption>" : "") + "</figure>";
   }
 
@@ -338,10 +349,10 @@
     text: function (b) {
       var span = Math.max(3, Math.min(12, +b.span || 6));
       var col = b.column || "left";
-      var start = col === "left" ? 1 : col === "right" ? 13 - span : col === "center" ? Math.floor((12 - span) / 2) + 1 : 1;
+      var start = col === "left" ? 1 : col === "right" ? 13 - span : col === "center" ? Math.floor((12 - span) / 2) + 1 : col === "custom" ? Math.max(1, Math.min(13 - span, +b.start || 1)) : 1;
       if (col === "full") span = 12;
       return '<div class="wrap"><div class="grid12 b-text' + (b.style === "lead" ? " is-lead" : "") + '">' +
-        '<div class="text-col" style="--tc:' + start + " / span " + span + '">' + sideText(b) + "</div></div></div>";
+        '<div class="text-col" data-sz="text" data-sz-id="' + esc(b.id) + '" data-sz-h="w e" style="--tc:' + start + " / span " + span + '">' + sideText(b) + "</div></div></div>";
     },
 
     images: function (b, seed) {
@@ -369,7 +380,7 @@
         var r = ratioNum(m, "4:3");
         return '<figure class="zoomable" data-group="' + b.id + '" data-idx="' + i + '" style="--ar:' + r.toFixed(4) + '">' + ph(m, { seed: seed + i, ratio: "4:3", style: "height:100%;width:auto;" }) + "</figure>";
       }).join("");
-      var inner = '<div class="car" style="--car-h:' + (+b.height || 520) + "px;--car-h-m:" + Math.round((+b.height || 520) * 0.58) + 'px;--img-gap:' + (b.gap != null ? +b.gap : 10) + 'px">' +
+      var inner = '<div class="car" data-sz="car" data-sz-id="' + esc(b.id) + '" data-sz-h="s" style="--car-h:' + (+b.height || 520) + "px;--car-h-m:" + Math.round((+b.height || 520) * 0.58) + 'px;--img-gap:' + (b.gap != null ? +b.gap : 10) + 'px">' +
         '<div class="car-track">' + track + "</div>" +
         '<div class="car-nav"><span class="car-count">' + imgs.length + " images</span>" +
         '<span class="arrows"><button class="car-prev" aria-label="Previous">' + ICON.arrowL + '</button><button class="car-next" aria-label="Next">' + ICON.arrowR + "</button></span></div></div>";
@@ -423,9 +434,9 @@
         return '<button class="hs" data-hs="' + i + '" style="left:' + h.x + "%;top:" + h.y + "%;width:" + h.w + "%;height:" + h.h + '%" aria-label="' + esc(h.title || "Detail " + (i + 1)) + '"><span class="dot"></span></button>';
       }).join("");
       var cls = " markers-" + (b.markers || "touch") + (b.showAreas || !img.src ? " show-areas" : "");
-      return '<div class="ill-stage' + cls + '" style="--stage-bg:' + esc(b.background || "#d4d4d4") + ";--ill-w:" + (+b.illWidth || 52) + "%;" + (b.padding != null && b.padding !== "" ? "--stage-pad:" + (+b.padding) + "px;" : "") + '">' +
+      return '<div class="ill-stage' + cls + '" data-sz="block" data-sz-id="' + esc(b.id) + '" data-sz-h="n" style="--stage-bg:' + esc(b.background || "#d4d4d4") + ";--ill-w:" + (+b.illWidth || 52) + "%;" + (b.padding != null && b.padding !== "" ? "--stage-pad:" + (+b.padding) + "px;" : "") + '">' +
         (b.title ? '<div class="ill-title">' + esc(b.title) + "</div>" : "") +
-        '<div class="ill-wrap">' + ph({ src: img.src, color: img.color || "#f5f3ef", ratio: img.ratio || "7:2", natural: img.natural, fit: img.fit || "cover", alt: img.alt }, { eager: true }) + spots + "</div>" +
+        '<div class="wrap ill-grid"><div class="grid12"><div class="ill-wrap' + (b.illCol ? " is-placed" : "") + '" data-sz="ill" data-sz-id="' + esc(b.id) + '" data-sz-h="w e" style="' + colStyle(b.illCol) + '">' + ph({ src: img.src, color: img.color || "#f5f3ef", ratio: img.ratio || "7:2", natural: img.natural, fit: img.fit || "cover", alt: img.alt }, { eager: true }) + spots + "</div></div></div>" +
         '<div class="ill-pop" aria-hidden="true"></div>' +
         '<div class="ill-sheet"><div class="hint">Tap a part of the drawing to explore</div></div></div>';
     },
@@ -554,6 +565,7 @@
     }
 
     function open(i) {
+      if (document.documentElement.classList.contains("layout-mode")) return;
       clearTimeout(closeT);
       if (i === current && pop.classList.contains("is-open")) return;
       current = i;
@@ -706,7 +718,8 @@
       '<div class="svc-list">' + items.map(function (s, i) {
         var n = (i + 1 < 10 ? "0" : "") + (i + 1);
         var tag = s.link ? "a" : "div";
-        return "<" + tag + ' class="svc"' + (s.link ? ' href="' + esc(s.link) + '"' : "") + ">" + ph(s.image || {}, { ratio: "16:9", seed: "svc" + i }) +
+        return "<" + tag + ' class="svc"' + (s.link ? ' href="' + esc(s.link) + '"' : "") + (pg.imageCols ? ' style="--img-cols:' + (+pg.imageCols) + '"' : "") + ">" +
+          ph(s.image || {}, { ratio: "16:9", seed: "svc" + i }).replace('<div class="ph', '<div data-sz="svc-img" data-sz-id="services" data-sz-sub="' + i + '" data-sz-h="e" class="ph') +
           '<div class="svc-txt"><h2 class="svc-title"><span class="svc-num">' + n + "</span><span>" + esc(s.title) + "</span></h2>" +
           '<div class="svc-desc">' + rich(s.text) + "</div></div></" + tag + ">";
       }).join("") + "</div></div>";
@@ -734,7 +747,7 @@
     return '<div class="page wrap wrap--narrow connect" data-title="' + esc(pg.title || "Connect") + '">' +
       (pg.eyebrow ? '<div class="eyebrow eyebrow--serif">' + esc(pg.eyebrow) + "</div>" : "") +
       '<h1 class="display">' + esc(pg.title || "Start a Conversation") + "</h1>" + (pg.intro ? '<p class="lede">' + esc(pg.intro) + "</p>" : "") +
-      '<div class="connect-grid"><form class="enquiry" novalidate>' +
+      '<div class="connect-grid grid12"><form class="enquiry" novalidate data-sz="connect-form" data-sz-id="connect" data-sz-h="w e" style="' + colStyle(pg.formCol) + '">' +
       '<div class="form-field"><label for="f-name">Full name *</label><input id="f-name" name="name" required placeholder="' + esc(pg.namePlaceholder || "e.g. Varun Shirvaikar") + '" autocomplete="name"></div>' +
       '<div class="form-field"><span class="flabel">Preferred mode of contact :</span><div class="modes" role="radiogroup">' +
         '<button type="button" data-mode="email" class="is-on" aria-label="Email">' + ICON.mailSolid + '</button><button type="button" data-mode="phone" aria-label="Phone">' + ICON.phone + '</button><button type="button" data-mode="whatsapp" aria-label="Whatsapp">' + ICON.whatsapp + "</button></div>" +
@@ -744,7 +757,7 @@
       '<div class="form-field"><label for="f-loc">Project location</label><input id="f-loc" name="location" placeholder="e.g. Mumbai, Maharashtra"></div>' +
       '<div class="form-field"><label for="f-msg">Tell us about your project <span class="count">0/' + max + '</span></label><textarea id="f-msg" name="message" maxlength="' + max + '" placeholder="e.g. Tell us about your plot location , site area , and vision....."></textarea></div>' +
       '<button class="btn-dark" type="submit">' + esc(pg.submitLabel || "Send Enquiry") + '</button><p class="form-note" role="status"></p>' +
-      '</form><aside class="details">' + details + "</aside></div></div>";
+      '</form><aside class="details" data-sz="connect-details" data-sz-id="connect" data-sz-h="w e" style="' + colStyle(pg.detailsCol) + '">' + details + "</aside></div></div>";
   }
 
   function hydrateConnect(root) {
@@ -781,6 +794,288 @@
     };
   }
 
+
+  /* ---------------------------------------------------------------- resize mode (editor preview only)
+     Elements marked data-sz can be selected and resized with handles.
+       data-sz     kind of element (block, side, main, text, ill, fig, car, tile, hero-media, …)
+       data-sz-id  block id / project slug the size is saved on
+       data-sz-sub index inside the block (images)
+       data-sz-h   which handles it has: n (space above), s (height), w / e (columns), es (tile corner)
+     Widths snap to the 12-column grid of the element's container, heights and spacing to 8px,
+     tiles to the index grid. The result is posted to the editor, which stores it in the content. */
+  var Sizer = (function () {
+    var S = { layout: false, grid: false, el: null, key: null, drag: null };
+    var STEP = 8;
+    var NAMES = { block: "Block", side: "Text column", main: "Media", text: "Text", ill: "Illustration", fig: "Image", car: "Carousel", tile: "Tile",
+      "hero-media": "Header image", "hero-info": "Header text", "svc-img": "Service image", "connect-form": "Form", "connect-details": "Details" };
+    var frame, tagLbl, ctxEl, overlay;
+
+    function build() {
+      frame = document.createElement("div");
+      frame.className = "sz-frame";
+      frame.innerHTML = '<div class="sz-tag"><span></span><button data-act="parent" title="Select the element around this one">↑ Parent</button><button data-act="reset" title="Back to the default size">Reset</button></div>' +
+        ["n", "s", "w", "e", "se"].map(function (h) { return '<i data-h="' + h + '"></i>'; }).join("");
+      document.body.appendChild(frame);
+      tagLbl = frame.querySelector(".sz-tag span");
+      ctxEl = document.createElement("div"); ctxEl.className = "gov-ctx"; document.body.appendChild(ctxEl);
+      overlay = document.createElement("div"); overlay.className = "gov"; overlay.setAttribute("aria-hidden", "true"); document.body.appendChild(overlay);
+
+      frame.querySelector("[data-act=parent]").onclick = function (e) {
+        e.stopPropagation();
+        var p = S.el && S.el.parentElement && S.el.parentElement.closest("[data-sz]");
+        if (p) select(p);
+      };
+      frame.querySelector("[data-act=reset]").onclick = function (e) {
+        e.stopPropagation();
+        if (S.el) post(msgFor(S.el, null, true));
+      };
+      $$("i", frame).forEach(function (hd) { hd.addEventListener("pointerdown", startDrag); });
+
+      document.addEventListener("click", function (e) {
+        if (!S.layout || e.target.closest(".sz-frame")) return;
+        e.preventDefault(); e.stopPropagation();
+        select(e.target.closest("[data-sz]"));
+      }, true);
+      document.addEventListener("submit", function (e) { if (S.layout) e.preventDefault(); }, true);
+      document.addEventListener("mouseover", function (e) {
+        if (!S.layout) return;
+        var t = e.target.closest("[data-sz]");
+        $$(".sz-hover").forEach(function (x) { if (x !== t) x.classList.remove("sz-hover"); });
+        if (t && t !== S.el) t.classList.add("sz-hover");
+      });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && S.layout) select(null); });
+      window.addEventListener("resize", function () { place(); drawOverlay(); });
+      window.addEventListener("scroll", function () { if (S.el) drawCtx(); }, { passive: true });
+    }
+
+    function keyOf(el) { return [el.getAttribute("data-sz"), el.getAttribute("data-sz-id") || "", el.getAttribute("data-sz-sub") || ""].join("|"); }
+    function byKey(k) {
+      var p = k.split("|");
+      return $$('[data-sz="' + p[0] + '"]').filter(function (e) { return (e.getAttribute("data-sz-id") || "") === p[1] && (e.getAttribute("data-sz-sub") || "") === p[2]; })[0];
+    }
+
+    function select(el) {
+      $$(".sz-hover").forEach(function (x) { x.classList.remove("sz-hover"); });
+      S.el = el || null; S.key = el ? keyOf(el) : null;
+      place();
+      if (el && el.getAttribute("data-sz-id")) post({ type: "aranya:sizeSelect", kind: el.getAttribute("data-sz"), id: el.getAttribute("data-sz-id"), sub: el.getAttribute("data-sz-sub") });
+    }
+
+    /* the 12-column grid an element snaps to: its parent grid, or the page column it sits in */
+    function gridOf(el) {
+      var kind = el.getAttribute("data-sz");
+      if (kind === "tile") {
+        var tl = el.parentElement, cs0 = getComputedStyle(tl), cols = cs0.gridTemplateColumns.split(" ").length, r0 = tl.getBoundingClientRect();
+        return { tiles: true, cols: cols, cell: r0.width / cols };
+      }
+      var ctx = el.parentElement;
+      if (kind === "svc-img") ctx = el.closest(".wrap");
+      else if (!ctx.classList.contains("grid12")) ctx = el.closest(".grid12") || el.closest(".wrap");
+      var cs = getComputedStyle(ctx), r = ctx.getBoundingClientRect();
+      var left = r.left + parseFloat(cs.paddingLeft) + parseFloat(cs.borderLeftWidth);
+      var w = r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth);
+      var g = parseFloat(cs.columnGap);
+      if (!isFinite(g) || !ctx.classList.contains("grid12")) g = gapPx();
+      var colW = (w - 11 * g) / 12;
+      return { ctx: ctx, left: left, width: w, gap: g, colW: colW, pitch: colW + g, top: r.top, height: r.height };
+    }
+    var _gap = null;
+    function gapPx() {
+      if (_gap != null) return _gap;
+      var pr = document.createElement("div"); pr.className = "grid12"; pr.style.cssText = "position:absolute;visibility:hidden;width:600px";
+      document.body.appendChild(pr); _gap = parseFloat(getComputedStyle(pr).columnGap) || 20; pr.remove();
+      setTimeout(function () { _gap = null; }, 1000);
+      return _gap;
+    }
+    function snapCols(G, left, right) {
+      var i = Math.round((left - G.left) / G.pitch); i = Math.max(0, Math.min(11, i));
+      var j = Math.round((right - G.left - G.colW) / G.pitch); j = Math.max(i, Math.min(11, j));
+      return [i + 1, j - i + 1];
+    }
+    function colsOf(el, G) { var r = el.getBoundingClientRect(); return snapCols(G, r.left, r.right); }
+    function snap(v) { return Math.max(0, Math.round(v / STEP) * STEP); }
+
+    function label(el) {
+      var k = el.getAttribute("data-sz"), r = el.getBoundingClientRect(), txt = NAMES[k] || k;
+      if (k === "tile") { var cs = getComputedStyle(el); return txt + " · " + (cs.getPropertyValue("--tw").trim() || 1) + "×" + (cs.getPropertyValue("--th").trim() || 1); }
+      if (k === "fig" || (k === "hero-media" && S.drag && S.drag.h === "s")) return txt + " · " + Math.round(r.width) + "×" + Math.round(r.height) + "px";
+      if (k === "car") return txt + " · " + Math.round(($(".car-track", el) || el).getBoundingClientRect().height) + "px tall";
+      if (k === "block" && S.drag && S.drag.h === "n") return txt + " · " + S.drag.gap + "px above";
+      if (k === "block" && S.drag && S.drag.h === "s") return txt + " · " + Math.round(r.height) + "px";
+      var c = colsOf(el, gridOf(el));
+      if (k === "svc-img") return txt + " · " + c[1] + " of 12 columns";
+      return txt + " · columns " + c[0] + "–" + (c[0] + c[1] - 1) + " (" + c[1] + ")";
+    }
+
+    function place() {
+      if (!frame) return;
+      var el = S.el;
+      if (!S.layout || !el || !document.contains(el)) { frame.classList.remove("on"); ctxEl.classList.remove("on"); return; }
+      var r = el.getBoundingClientRect();
+      frame.style.left = r.left + window.scrollX + "px"; frame.style.top = r.top + window.scrollY + "px";
+      frame.style.width = r.width + "px"; frame.style.height = r.height + "px";
+      var hs = el.getAttribute("data-sz-h") || "";   // space-separated handle names
+      var first = el.closest(".blocks") && el.getAttribute("data-sz") === "block" && !el.closest(".block").previousElementSibling;
+      $$("i", frame).forEach(function (i) {
+        var h = i.getAttribute("data-h");
+        var on = hs.split(/\s+/).indexOf(h) > -1;
+        if (h === "n" && first) on = false;        // the first block has nothing above it to space from
+        i.classList.toggle("on", on);
+      });
+      frame.classList.toggle("flip", r.top < 90);
+      tagLbl.textContent = label(el);
+      frame.classList.add("on");
+      drawCtx();
+    }
+
+    function drawCtx() {
+      if (!S.el || !S.grid) { ctxEl.classList.remove("on"); return; }
+      var G = gridOf(S.el);
+      if (G.tiles) { ctxEl.classList.remove("on"); return; }
+      ctxEl.style.left = G.left + window.scrollX + "px"; ctxEl.style.top = G.top + window.scrollY + "px";
+      ctxEl.style.width = G.width + "px"; ctxEl.style.height = G.height + "px";
+      var html = "";
+      for (var i = 0; i < 12; i++) html += '<i style="left:' + (i * G.pitch) + "px;width:" + G.colW + 'px"></i>';
+      ctxEl.innerHTML = html;
+      ctxEl.classList.add("on");
+    }
+
+    function drawOverlay() {
+      if (!overlay) return;
+      var r0 = route()[0], cells = "";
+      if (r0 === "projects") { for (var t = 0; t < 6; t++) cells += "<i></i>"; overlay.innerHTML = '<div class="tiles">' + cells + "</div>"; return; }
+      for (var i = 0; i < 12; i++) cells += "<i></i>";
+      var narrow = /^(ethos|about|services|connect|contact)$/.test(r0);
+      overlay.innerHTML = '<div class="wrap' + (narrow ? " wrap--narrow" : "") + '"><div class="grid12">' + cells + "</div></div>";
+    }
+
+    /* ---- dragging */
+    function startDrag(e) {
+      e.preventDefault(); e.stopPropagation();
+      var el = S.el; if (!el) return;
+      var h = e.currentTarget.getAttribute("data-h");
+      var kind = el.getAttribute("data-sz");
+      var sec = el.closest(".block");
+      S.drag = {
+        h: h, kind: kind, x: e.clientX, y: e.clientY, r0: el.getBoundingClientRect(), G: gridOf(el), hd: e.currentTarget,
+        gap0: sec ? parseFloat(getComputedStyle(sec).marginTop) || 0 : 0, gap: 0,
+        track0: kind === "car" ? ($(".car-track", el) || el).getBoundingClientRect().height : 0,
+        ph0: ($(".ph", el) || el).getBoundingClientRect()
+      };
+      S.drag.gap = S.drag.gap0;
+      var PAIR = { side: "main", main: "side", "connect-form": "connect-details", "connect-details": "connect-form" };
+      if (PAIR[kind]) {
+        var other = $$('[data-sz="' + PAIR[kind] + '"]').filter(function (x) { return x.getAttribute("data-sz-id") === el.getAttribute("data-sz-id"); })[0];
+        var ro = other && other.getBoundingClientRect(), r = S.drag.r0;
+        if (other && ro.top < r.bottom && r.top < ro.bottom) {     // side by side, not stacked
+          S.drag.other = other; S.drag.otherKind = PAIR[kind];
+          S.drag.c0 = colsOf(el, S.drag.G); S.drag.oc0 = colsOf(other, S.drag.G);
+        }
+      }
+      e.currentTarget.classList.add("drag");
+      document.documentElement.classList.add("sz-dragging");
+      e.currentTarget.setPointerCapture(e.pointerId);
+      e.currentTarget.addEventListener("pointermove", moveDrag);
+      e.currentTarget.addEventListener("pointerup", endDrag);
+      e.currentTarget.addEventListener("pointercancel", endDrag);
+    }
+
+    function moveDrag(e) {
+      var d = S.drag, el = S.el; if (!d || !el) return;
+      var dx = e.clientX - d.x, dy = e.clientY - d.y, r0 = d.r0, G = d.G;
+      if (d.kind === "tile") {
+        var W = Math.max(1, Math.min(Math.min(3, G.cols), Math.round((r0.width + (d.h !== "s" ? dx : 0)) / G.cell)));
+        var H = Math.max(1, Math.min(3, Math.round((r0.height + (d.h !== "e" ? dy : 0)) / G.cell)));
+        el.style.setProperty("--tw", W); el.style.setProperty("--th", H);
+        d.val = { w: W, h: H };
+      } else if (d.h === "w" || d.h === "e") {
+        var c = snapCols(G, r0.left + (d.h === "w" ? dx : 0), r0.right + (d.h === "e" ? dx : 0));
+        if (d.kind === "svc-img") {
+          var n = Math.max(2, Math.min(9, c[0] + c[1] - 1));
+          $$(".svc").forEach(function (sv) { sv.style.setProperty("--img-cols", n); });
+          d.val = { cols: n };
+        } else {
+          d.val = { col: c };
+          if (d.other) {
+            // push the neighbour aside instead of overlapping it
+            var a = [c[0], c[0] + c[1] - 1], o = [d.oc0[0], d.oc0[0] + d.oc0[1] - 1];
+            if (d.oc0[0] > d.c0[0]) { if (a[1] > 11) a[1] = 11; if (a[1] >= o[0]) o[0] = a[1] + 1; if (o[1] < o[0]) o[1] = o[0]; }
+            else { if (a[0] < 2) a[0] = 2; if (a[0] <= o[1]) o[1] = a[0] - 1; if (o[0] > o[1]) o[0] = o[1]; }
+            if (a[1] < a[0]) a[1] = a[0];
+            c = [a[0], a[1] - a[0] + 1];
+            var oc = [o[0], o[1] - o[0] + 1];
+            d.other.style.gridColumn = oc[0] + " / span " + oc[1]; d.other.style.gridRow = "1";
+            el.style.gridRow = "1";
+            d.val = { col: c, otherCol: oc, otherKind: d.otherKind };
+          }
+          el.style.gridColumn = c[0] + " / span " + c[1];
+          if (d.kind === "ill") el.classList.add("is-placed");
+        }
+      } else if (d.h === "n") {
+        d.gap = snap(d.gap0 + dy);
+        el.closest(".block").style.setProperty("--gap", d.gap + "px");
+        d.val = { gap: d.gap };
+      } else if (d.h === "s") {
+        if (d.kind === "car") {
+          var hh = Math.max(120, snap(d.track0 + dy));
+          el.style.setProperty("--car-h", hh + "px");
+          d.val = { height: hh };
+        } else if (d.kind === "block") {
+          var sz = snap(r0.height + dy);
+          var sp = el.firstElementChild; if (sp) sp.style.height = sz + "px";
+          d.val = { size: sz };
+        } else {   // image height → new ratio
+          var ph0 = $(".ph", el) || el;
+          var w0 = d.ph0.width;
+          var nh = Math.max(STEP * 3, snap(d.ph0.height + dy));
+          ph0.style.aspectRatio = w0 + " / " + nh;
+          if (d.kind === "fig") el.style.setProperty("--r", (w0 / nh).toFixed(4));
+          d.val = { ratio: Math.round(w0) + ":" + nh };
+        }
+      }
+      place();
+    }
+
+    function endDrag(e) {
+      var d = S.drag; if (!d) return;
+      d.hd.classList.remove("drag");
+      d.hd.removeEventListener("pointermove", moveDrag);
+      d.hd.removeEventListener("pointerup", endDrag);
+      d.hd.removeEventListener("pointercancel", endDrag);
+      document.documentElement.classList.remove("sz-dragging");
+      S.drag = null;
+      if (d.val && S.el) post(msgFor(S.el, d.val, false));
+    }
+
+    function msgFor(el, val, reset) {
+      var kind = el.getAttribute("data-sz"), m = { type: "aranya:layout", kind: kind, id: el.getAttribute("data-sz-id"), sub: el.getAttribute("data-sz-sub"), reset: !!reset, value: val || {} };
+      // side & main / form & details are saved under their own names (and as a pair when side by side)
+      if (!reset && val && val.col && (kind === "side" || kind === "main" || kind === "connect-form" || kind === "connect-details")) {
+        m.value = {}; m.value[kind] = val.col;
+        if (val.otherKind) m.value[val.otherKind] = val.otherCol;
+      }
+      return m;
+    }
+
+    return {
+      setModes: function (o) {
+        if (!frame) build();
+        S.layout = !!o.layout; S.grid = !!o.grid;
+        document.documentElement.classList.toggle("layout-mode", S.layout);
+        document.documentElement.classList.toggle("show-grid", S.grid);
+        if (!S.layout) { S.el = null; S.key = null; $$(".sz-hover").forEach(function (x) { x.classList.remove("sz-hover"); }); }
+        drawOverlay(); place();
+      },
+      afterRender: function () {
+        if (!frame) return;
+        drawOverlay();
+        S.el = S.key ? byKey(S.key) || null : null;
+        if (!S.el) S.key = null;
+        setTimeout(place, 30);
+      }
+    };
+  })();
+
   /* ---------------------------------------------------------------- preview bridge */
   function post(msg) { try { window.parent.postMessage(msg, "*"); } catch (e) { /* ignore */ } }
   if (PREVIEW) {
@@ -804,6 +1099,8 @@
         render(true);
       } else if (d.type === "aranya:navigate") {
         if (location.hash !== d.route) location.hash = d.route; else render(false);
+      } else if (d.type === "aranya:modes") {
+        Sizer.setModes(d);
       } else if (d.type === "aranya:focusBlock") {
         $$(".is-picked").forEach(function (x) { x.classList.remove("is-picked"); });
         var el = $('[data-block="' + d.id + '"]');

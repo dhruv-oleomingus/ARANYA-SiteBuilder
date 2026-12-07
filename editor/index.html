@@ -12,6 +12,10 @@
     <div class="brand"><b>aranyā</b><span>Site Builder</span></div>
     <div class="conn" id="conn"></div>
     <div class="spacer"></div>
+    <div class="seg" id="modes" role="group" aria-label="Layout tools">
+      <button data-mode="grid" title="Show the column grid over the preview (G)">Grid</button>
+      <button data-mode="layout" title="Click elements in the preview and drag their handles to resize (R)">Resize</button>
+    </div>
     <div class="seg" id="devices" role="group" aria-label="Preview size">
       <button data-dev="desktop" class="on" title="Desktop preview">Desktop</button>
       <button data-dev="tablet" title="Tablet preview">Tablet</button>
@@ -42,7 +46,7 @@
     <section class="form" id="form"></section>
     <div class="gutter" id="gutter" title="Drag to resize"></div>
     <section class="preview" id="previewPane">
-      <div class="pv-bar"><span id="pvRoute">#/projects</span><span class="pv-hint">Double-click any block in the preview to edit it</span></div>
+      <div class="pv-bar"><span id="pvRoute">#/projects</span><span class="pv-hint" id="pvHint">Double-click any block in the preview to edit it</span></div>
       <div class="pv-stage" id="pvStage"><iframe id="preview" title="Site preview" src="../site/index.html?preview=1#/projects"></iframe></div>
     </section>
   </div>

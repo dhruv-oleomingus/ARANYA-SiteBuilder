@@ -52,6 +52,7 @@
     open: new WeakSet(), closedCards: new Set(JSON.parse(localStorage.getItem("aranya-closed") || "[]")),
     hsSel: new WeakMap(), picked: null, search: "", device: "desktop",
     previewReady: false, pvRoute: "#/projects",
+    modes: Object.assign({ grid: false, layout: false }, JSON.parse(localStorage.getItem("aranya-modes") || "{}")),
     prefs: Object.assign({ resize: true, max: 2400, quality: 0.86 }, JSON.parse(localStorage.getItem("aranya-prefs") || "{}"))
   };
   const C = () => E.content;
@@ -345,10 +346,95 @@
   window.addEventListener("message", (e) => {
     if (!frame() || e.source !== frame().contentWindow) return;
     const d = e.data || {};
-    if (d.type === "aranya:ready") { E.previewReady = true; pushPreview(); navPreview(routeFor(E.sel)); }
+    if (d.type === "aranya:ready") { E.previewReady = true; pushPreview(); navPreview(routeFor(E.sel)); sendModes(); }
+    if (d.type === "aranya:layout") applyLayout(d);
+    if (d.type === "aranya:sizeSelect") onSizeSelect(d);
     if (d.type === "aranya:route") { E.pvRoute = d.route; $("#pvRoute").textContent = d.route; }
     if (d.type === "aranya:pick") pickBlock(d.id);
   });
+
+  /* ------------------------------------------------------------------ resize & grid (handles live in the preview) */
+  function sendModes() {
+    $$("#modes button").forEach((b) => b.classList.toggle("on", !!E.modes[b.dataset.mode]));
+    $("#pvHint").textContent = E.modes.layout ? "Click an element, drag its handles · Esc to deselect" : "Double-click any block in the preview to edit it";
+    localStorage.setItem("aranya-modes", JSON.stringify(E.modes));
+    if (E.previewReady) frame().contentWindow.postMessage(Object.assign({ type: "aranya:modes" }, E.modes), "*");
+  }
+  function toggleMode(m) {
+    E.modes[m] = !E.modes[m];
+    if (m === "layout" && E.modes.layout && !localStorage.getItem("aranya-grid-touched")) E.modes.grid = true;   // first time: show the grid too
+    if (m === "grid") localStorage.setItem("aranya-grid-touched", "1");
+    sendModes();
+  }
+  function findBlock(id) {
+    for (const p of C().projects) for (const b of p.blocks) if (b.id === id) return { b, sel: { kind: "project", id: p.id } };
+    for (const t of C().pages.ethos.tabs) for (const b of t.blocks) if (b.id === id) return { b, sel: { kind: "ethos", tab: t.id } };
+    return null;
+  }
+  const projectBySlug = (slug) => C().projects.find((p) => p.slug === slug);
+  function onSizeSelect(d) {
+    // keep the form in step with what's selected in the preview, without stealing focus
+    const f = findBlock(d.id);
+    if (f && !E.open.has(f.b)) { E.open.add(f.b); if (E.sel.kind === f.sel.kind && (E.sel.id === f.sel.id || E.sel.tab === f.sel.tab)) { E.picked = f.b.id; renderForm(); const el = $('.blk[data-id="' + f.b.id + '"]'); if (el) el.scrollIntoView({ block: "nearest", behavior: "smooth" }); } }
+  }
+  function applyLayout(d) {
+    const v = d.value || {}, reset = d.reset;
+    const f = findBlock(d.id), b = f && f.b;
+    const p = projectBySlug(d.id);
+    const del = (o, ...ks) => ks.forEach((k) => delete o[k]);
+    switch (d.kind) {
+      case "block":
+        if (!b) return;
+        if (reset) { del(b, "box", "gapBefore"); if (b.type === "spacer") b.size = 40; }
+        else { if (v.col) b.box = v.col; if ("gap" in v) b.gapBefore = v.gap; if ("size" in v) b.size = v.size; }
+        break;
+      case "side": case "main":
+        if (!b) return;
+        if (reset) del(b, "sideCol", "mainCol"); else { if (v.side) b.sideCol = v.side; if (v.main) b.mainCol = v.main; }
+        break;
+      case "text":
+        if (!b) return;
+        if (reset) { b.column = "left"; b.span = 6; del(b, "start"); } else { b.column = "custom"; b.start = v.col[0]; b.span = v.col[1]; }
+        break;
+      case "ill":
+        if (!b) return;
+        if (reset) del(b, "illCol"); else b.illCol = v.col;
+        break;
+      case "fig": {
+        const img = b && (b.images || [])[+d.sub]; if (!img) return;
+        img.ratio = reset ? "3:2" : v.ratio;
+        break;
+      }
+      case "car":
+        if (!b) return;
+        if (reset) del(b, "height"); else b.height = v.height;
+        break;
+      case "tile":
+        if (!p) return;
+        p.tile = reset ? { w: 1, h: 1 } : { w: v.w, h: v.h };
+        break;
+      case "hero-media": case "hero-info":
+        if (!p) return;
+        p.heroCols = p.heroCols || {};
+        if (reset) { delete p.heroCols[d.kind === "hero-media" ? "media" : "info"]; if (d.kind === "hero-media") p.hero.ratio = "3:2"; }
+        else { if (v.col) p.heroCols[d.kind === "hero-media" ? "media" : "info"] = v.col; if (v.ratio) p.hero.ratio = v.ratio; }
+        if (!Object.keys(p.heroCols).length) delete p.heroCols;
+        break;
+      case "svc-img": {
+        const pg = C().pages.services;
+        if (reset) delete pg.imageCols; else pg.imageCols = v.cols;
+        break;
+      }
+      case "connect-form": case "connect-details": {
+        const pg = C().pages.connect;
+        if (reset) del(pg, "formCol", "detailsCol"); else { if (v["connect-form"]) pg.formCol = v["connect-form"]; if (v["connect-details"]) pg.detailsCol = v["connect-details"]; }
+        break;
+      }
+      default: return;
+    }
+    changed(true);
+    toast(reset ? "Size reset" : "Resized — ⌘Z to undo");
+  }
 
   function fitPreview() {
     const st = $("#pvStage"), fr = frame();
@@ -616,7 +702,7 @@
       const it_el = h("div", { class: "item" + (open ? "" : " closed") });
       const body = h("div", { class: "i-b" });
       let built = false;
-      const build = () => { if (!built) { body.append(...[].concat(opt.body(it, i))); built = true; } };
+      const build = () => { if (!built) { body.append(...[].concat(opt.body(it, i)).filter(Boolean)); built = true; } };
       if (open) build();
       const btn = (t, title, fn, dis, cls) => h("button", { class: "ib " + (cls || ""), title, disabled: !!dis, onclick: (e) => { e.stopPropagation(); fn(); } }, t);
       const hd = h("div", { class: "i-h", onclick: () => {
@@ -722,7 +808,7 @@
     const el = h("div", { class: "blk" + (open ? "" : " closed") + (b.hidden ? " hid" : "") + (E.picked === b.id ? " picked" : ""), "data-id": b.id, "data-type": b.type });
     const body = h("div", { class: "b-b" });
     let built = false;
-    const build = () => { if (!built) { body.append(...blockForm(b, arr)); built = true; } };
+    const build = () => { if (!built) { body.append(...blockForm(b, arr).filter(Boolean)); built = true; } };
     if (open) build();
     const btn = (t, title, fn, dis, cls) => h("button", { class: "ib " + (cls || ""), title, disabled: !!dis, onclick: (e) => { e.stopPropagation(); fn(); } }, t);
     const titleEl = h("span", { class: "t" }, blockTitle(b));
@@ -746,18 +832,30 @@
       fText(b, "heading", "Heading"),
       fText(b, "body", "Text", { multi: true, rows: 4, hint: "blank line = new paragraph · **bold** · *italic* · [link](url)" }),
       row(2,
-        fSelect(b, "textPos", "Text position", [["left", "Left of media"], ["right", "Right of media"], ["top", "Above media"], ["none", "Hide text"]], { def: opt.defPos || "left" }),
+        fSelect(b, "textPos", "Text position", [["left", "Left of media"], ["right", "Right of media"], ["top", "Above media"], ["none", "Hide text"]], { def: opt.defPos || "left", onChange: () => { delete b.sideCol; delete b.mainCol; } }),
         fRange(b, "textWidth", "Text width (of 12 columns)", 2, 8, 1, "", 4)),
       row(3,
-        fSelect(b, "textGap", "Gap", [["0", "None"], ["1", "1 column"], ["2", "2 columns"]], { def: "1", num: true }),
+        fSelect(b, "textGap", "Gap", [["0", "None"], ["1", "1 column"], ["2", "2 columns"]], { def: "1", num: true, onChange: () => { delete b.sideCol; delete b.mainCol; } }),
         fSelect(b, "valign", "Align", [["start", "Top"], ["center", "Middle"], ["end", "Bottom"]], { def: "start" }),
         fSelect(b, "align", "Paragraphs", [["justify", "Justified"], ["left", "Left"]], { def: "justify" }))
     ];
     return out;
   }
 
+  function sizedNote(b) {
+    const parts = [];
+    if (b.box) parts.push("block: columns " + b.box[0] + "–" + (b.box[0] + b.box[1] - 1));
+    if (b.sideCol) parts.push("text: columns " + b.sideCol[0] + "–" + (b.sideCol[0] + b.sideCol[1] - 1));
+    if (b.mainCol) parts.push("media: columns " + b.mainCol[0] + "–" + (b.mainCol[0] + b.mainCol[1] - 1));
+    if (b.illCol) parts.push("drawing: columns " + b.illCol[0] + "–" + (b.illCol[0] + b.illCol[1] - 1));
+    if (b.type === "text" && b.column === "custom") parts.push("text: columns " + b.start + "–" + (+b.start + +b.span - 1));
+    if (!parts.length) return null;
+    return h("div", { class: "note", style: "display:flex;gap:8px;align-items:center;justify-content:space-between" },
+      h("span", null, "Sized with handles — " + parts.join(" · ")),
+      h("button", { class: "btn sm", onclick: () => { ["box", "sideCol", "mainCol", "illCol", "start"].forEach((k) => delete b[k]); if (b.column === "custom") b.column = "left"; changed(true); } }, "Reset"));
+  }
   function advanced(b) {
-    return [subH("Layout & link"),
+    return [subH("Layout & link"), sizedNote(b),
       row(3,
         fSelect(b, "width", "Width", [["wide", "Content width"], ["narrow", "Narrow"], ["full", "Edge to edge"]], { def: b.type === "illustration" ? "full" : "wide" }),
         fText(b, "gapBefore", "Space above (px)", { type: "number", ph: "auto" }),
@@ -771,7 +869,7 @@
       case "text":
         F.push(fText(b, "heading", "Heading"), fText(b, "body", "Text", { multi: true, tall: true, hint: "blank line = new paragraph · **bold** · *italic* · [link](url)" }),
           row(2, fSelect(b, "style", "Style", [["normal", "Normal"], ["lead", "Large serif (intro)"]], { def: "normal" }), fSelect(b, "align", "Paragraphs", [["justify", "Justified"], ["left", "Left"]], { def: "justify" })),
-          row(2, fSelect(b, "column", "Position", [["left", "Left"], ["center", "Centre"], ["right", "Right"], ["full", "Full width"]], { def: "left" }), fRange(b, "span", "Width (columns)", 3, 12, 1, "", 6)));
+          row(2, fSelect(b, "column", "Position", [["left", "Left"], ["center", "Centre"], ["right", "Right"], ["full", "Full width"], ["custom", "Custom (set with handles)"]], { def: "left" }), fRange(b, "span", "Width (columns)", 1, 12, 1, "", 6)));
         break;
       case "images":
         F.push(...sideText(b), subH("Images"),
@@ -990,10 +1088,12 @@
     C().projects.forEach((p, i) => {
       const t = p.thumb && (p.thumb.src || p.thumb.color) ? p.thumb : p.hero || {};
       const tile = p.tile = p.tile || { w: 1, h: 1 };
-      const el = h("div", { class: "pt" + (tile.w === 2 ? " w2" : "") + (tile.h === 2 ? " h2" : "") + (p.hidden ? " hid" : ""), draggable: true, title: p.title + " — drag to reorder, double-click to edit", style: "background-color:" + (t.color || "#bbb") },
+      const tw = Math.max(1, Math.min(3, +tile.w || 1)), th = Math.max(1, Math.min(3, +tile.h || 1));
+      const el = h("div", { class: "pt" + (p.hidden ? " hid" : ""), draggable: true, title: p.title + " — drag to reorder, double-click to edit",
+        style: "background-color:" + (t.color || "#bbb") + ";grid-column:span " + tw + ";grid-row:span " + th + ";aspect-ratio:" + tw + " / " + th },
         h("span", null, p.title),
-        h("div", { class: "sz" }, [[1, 1], [2, 1], [1, 2], [2, 2]].map(([w, hh]) =>
-          h("button", { class: tile.w === w && tile.h === hh ? "on" : "", title: "Tile size", onclick: (e) => { e.stopPropagation(); p.tile = { w, h: hh }; changed(true); } }, w + "×" + hh))));
+        h("div", { class: "sz" }, [[1, 1], [2, 1], [1, 2], [2, 2], [3, 2]].map(([w, hh]) =>
+          h("button", { class: tw === w && th === hh ? "on" : "", title: "Tile size", onclick: (e) => { e.stopPropagation(); p.tile = { w, h: hh }; changed(true); } }, w + "×" + hh))));
       if (t.src) { const u = mediaURL(t.src); if (u) el.style.backgroundImage = "url(" + JSON.stringify(u) + ")"; }
       el.addEventListener("dblclick", () => select({ kind: "project", id: p.id }));
       el.addEventListener("dragstart", () => (dragFrom = i));
@@ -1005,7 +1105,7 @@
     return [head("Project index", "#/projects"), h("div", { class: "f-body" },
       card("ix-text", "Page text", fText(pg, "title", "Title"), fText(pg, "subtitle", "Subtitle", { multi: true, rows: 2 }), fText(pg, "sortLabel", "Sort label")),
       card("ix-grid", "Grid — order & tile sizes",
-        note("Drag tiles to reorder. Hover a tile to make it wide (2×1), tall (1×2) or big (2×2). Double-click to edit the project. Thumbnails show in grey and turn to colour on hover."),
+        note("Drag tiles to reorder. Hover a tile for quick sizes, or turn on <b>Resize</b> and drag a tile's corner in the preview (up to 3×3). Double-click to edit the project."),
         planner),
       card("ix-filters", "Filters",
         note("Each group becomes a “Sort By” tab; its tags become the pill buttons. Tick tags on each project to place it."),
@@ -1044,6 +1144,7 @@
     const pg = C().pages.services;
     return [head("Services", "#/services"), h("div", { class: "f-body" },
       card("sv-text", "Page text", fText(pg, "eyebrow", "Small line above"), fText(pg, "title", "Title"), fText(pg, "intro", "Intro", { multi: true, rows: 2 })),
+      card("sv-layout", "Card layout", fRange(pg, "imageCols", "Image width (of 12 columns)", 2, 9, 1, "", 4)),
       card("sv-items", "Services",
         fList(pg.items, {
           label: (s, i) => (i < 9 ? "0" : "") + (i + 1) + " | " + (s.title || "Service"),
@@ -1063,6 +1164,7 @@
         fText(pg, "formEndpoint", "Form endpoint (optional)", { ph: "https://formspree.io/f/xxxxxx" }),
         note("Leave the endpoint empty and the form opens the visitor's email app addressed to you. Paste a Formspree / Getform URL to receive enquiries directly."),
         row(2, fText(pg, "recipient", "Send to email", { ph: C().settings.studio.email || "" }), fText(pg, "successMessage", "Thank-you message"))),
+      (pg.formCol || pg.detailsCol) ? card("cn-layout", "Layout", note("The form and details columns were sized with handles."), h("button", { class: "btn sm", onclick: () => { delete pg.formCol; delete pg.detailsCol; changed(true); } }, "Reset columns")) : null,
       card("cn-details", "Addresses, phone & socials", note("These live in <b>Site settings → Studio & contact details</b> so the footer and this page stay in sync."),
         h("button", { class: "btn sm", onclick: () => select({ kind: "settings" }) }, "Open site settings")))];
   }
@@ -1109,10 +1211,11 @@
           fCheck(p, "hidden", "Hide this project from the site (draft)")),
         card("pr-tile", "Index tile & filters",
           fMedia(p.thumb, "Thumbnail", { ratio: false, fixedRatio: tile.w / tile.h }),
-          field("Tile size", h("div", { class: "chips" }, [[1, 1, "Square"], [2, 1, "Wide 2×1"], [1, 2, "Tall 1×2"], [2, 2, "Big 2×2"]].map(([w, hh, l]) =>
-            h("button", { class: "chip" + (tile.w === w && tile.h === hh ? " on" : ""), onclick: () => { p.tile = { w, h: hh }; changed(true); } }, l)))),
+          field("Tile size", h("div", { class: "chips" }, [[1, 1, "Square"], [2, 1, "Wide 2×1"], [1, 2, "Tall 1×2"], [2, 2, "Big 2×2"], [3, 2, "Huge 3×2"]].map(([w, hh, l]) =>
+            h("button", { class: "chip" + (tile.w === w && tile.h === hh ? " on" : ""), onclick: () => { p.tile = { w, h: hh }; changed(true); } }, l))), "or drag its corner in Resize mode"),
           tagsUI.length ? tagsUI : note("Add filter groups on the Project index page.")),
         card("pr-hero", "Header",
+          p.heroCols ? h("div", { class: "note", style: "display:flex;gap:8px;align-items:center;justify-content:space-between" }, h("span", null, "Header sized with handles"), h("button", { class: "btn sm", onclick: () => { delete p.heroCols; changed(true); } }, "Reset")) : null,
           fMedia(p.hero, "Main image", { defRatio: "3:2", alt: true }),
           subH("Details beside the title"),
           fList(p.meta, {
@@ -1185,6 +1288,8 @@
   $("#saveBtn").onclick = save;
   $("#undoBtn").onclick = undo;
   $("#redoBtn").onclick = redo;
+  $$("#modes button").forEach((b) => b.onclick = () => toggleMode(b.dataset.mode));
+  sendModes();
   $$("#devices button").forEach((b) => b.onclick = () => { E.device = b.dataset.dev; $$("#devices button").forEach((x) => x.classList.toggle("on", x === b)); fitPreview(); });
   new ResizeObserver(fitPreview).observe($("#pvStage"));
   $("#moreBtn").onclick = (e) => { e.stopPropagation(); $("#moreMenu").hidden = !$("#moreMenu").hidden; };
@@ -1218,6 +1323,8 @@
     if (mod && e.key.toLowerCase() === "s") { e.preventDefault(); save(); }
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "");
     if (mod && e.key.toLowerCase() === "z" && !typing) { e.preventDefault(); e.shiftKey ? redo() : undo(); }
+    if (!mod && !typing && !e.altKey && e.key.toLowerCase() === "g") toggleMode("grid");
+    if (!mod && !typing && !e.altKey && e.key.toLowerCase() === "r") toggleMode("layout");
   });
   window.addEventListener("beforeunload", (e) => { if (E.dirty) { saveDraft(); e.preventDefault(); e.returnValue = ""; } });
 

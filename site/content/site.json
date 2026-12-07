@@ -420,7 +420,8 @@
         ],
         "Disciplines": [
           "Interiors"
-        ]
+        ],
+        "New group": []
       },
       "blocks": [
         {
@@ -428,7 +429,7 @@
           "type": "images",
           "heading": "Heading",
           "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
+          "textPos": "right",
           "textWidth": 4,
           "textGap": 1,
           "layout": "row",
@@ -449,9 +450,17 @@
             {
               "src": "",
               "color": "#7f5539",
-              "ratio": "2:3",
+              "ratio": "218:344",
               "caption": "Threshold"
             }
+          ],
+          "sideCol": [
+            8,
+            5
+          ],
+          "mainCol": [
+            1,
+            7
           ]
         },
         {
@@ -692,12 +701,790 @@
           "span": 6,
           "style": "normal"
         }
+      ],
+      "heroCols": {
+        "media": [
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "id": "p-mango-tree-house",
+      "slug": "mango-tree-house",
+      "title": "Mango Tree house",
+      "category": "Landscape",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 2,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#6f7d55"
+      },
+      "hero": {
+        "src": "",
+        "color": "#6f7d55",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-005",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#6f7d55",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-006",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
       ]
     },
     {
-      "id": "p-mirabel-house",
-      "slug": "mirabel-house",
-      "title": "Mirabel House",
+      "id": "p-trimbakeshwar",
+      "slug": "trimbakeshwar",
+      "title": "Trimbakeshwar",
+      "category": "Urban Design",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#9a8873"
+      },
+      "hero": {
+        "src": "",
+        "color": "#9a8873",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "URBAN DESIGN"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Urban Design"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-007",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#9a8873",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-008",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-krishna-prem",
+      "slug": "krishna-prem",
+      "title": "Krishna Prem",
+      "category": "Landscape",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#7f9b6b"
+      },
+      "hero": {
+        "src": "",
+        "color": "#7f9b6b",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-009",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#7f9b6b",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00a",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-aryan-paper-mills",
+      "slug": "aryan-paper-mills",
+      "title": "Aryan Paper Mills",
+      "category": "Landscape",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#a39a86"
+      },
+      "hero": {
+        "src": "",
+        "color": "#a39a86",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild",
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Landscape",
+          "Urban Design"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00b",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#a39a86",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00c",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-wri-goda-park",
+      "slug": "wri-goda-park",
+      "title": "WRI Goda Park",
+      "category": "Urban Design",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#5f7f6a"
+      },
+      "hero": {
+        "src": "",
+        "color": "#5f7f6a",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "URBAN DESIGN"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild"
+        ],
+        "Disciplines": [
+          "Urban Design",
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00d",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#5f7f6a",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00e",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-edge-samiras-garden",
+      "slug": "edge-samiras-garden",
+      "title": "Edge-Samira's Garden",
+      "category": "Landscape",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#6a8f72"
+      },
+      "hero": {
+        "src": "",
+        "color": "#6a8f72",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "LANDSCAPE"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Wild",
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Landscape"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00z",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#6a8f72",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-010",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-jay-day",
+      "slug": "jay-day",
+      "title": "Jay Day",
+      "category": "Architecture",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#6e8a4e"
+      },
+      "hero": {
+        "src": "",
+        "color": "#6e8a4e",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "ARCHITECTURE"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Entangled"
+        ],
+        "Disciplines": [
+          "Architecture"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00f",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#6e8a4e",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00g",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-leo-brunett",
+      "slug": "leo-brunett",
+      "title": "Leo Brunett",
+      "category": "Interiors",
+      "location": "",
+      "year": "",
+      "subtitle": "",
+      "hidden": false,
+      "tile": {
+        "w": 1,
+        "h": 1
+      },
+      "thumb": {
+        "src": "",
+        "color": "#c4b49a"
+      },
+      "hero": {
+        "src": "",
+        "color": "#c4b49a",
+        "ratio": "3:2"
+      },
+      "meta": [
+        {
+          "label": "Location",
+          "value": ""
+        },
+        {
+          "label": "Typology",
+          "value": "INTERIORS"
+        },
+        {
+          "label": "Area",
+          "value": ""
+        }
+      ],
+      "tags": {
+        "Typology": [
+          "Rooted"
+        ],
+        "Disciplines": [
+          "Interiors"
+        ]
+      },
+      "blocks": [
+        {
+          "id": "b-00h",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 4,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#c4b49a",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#c9b79c",
+              "ratio": "2:3"
+            },
+            {
+              "src": "",
+              "color": "#8d99ae",
+              "ratio": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "b-00i",
+          "type": "images",
+          "heading": "Heading",
+          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+          "textPos": "left",
+          "textWidth": 3,
+          "layout": "row",
+          "gap": 10,
+          "images": [
+            {
+              "src": "",
+              "color": "#b08968",
+              "ratio": "5:3.5"
+            },
+            {
+              "src": "",
+              "color": "#a5a58d",
+              "ratio": "5:3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-mirabel",
+      "slug": "mirabel",
+      "title": "Mirabel",
       "category": "Landscape",
       "location": "San Francisco, CA",
       "year": "2024",
@@ -792,1362 +1579,12 @@
       ]
     },
     {
-      "id": "p-banyan-courtyard",
-      "slug": "banyan-courtyard",
-      "title": "Banyan Courtyard",
-      "category": "Landscape",
-      "location": "Pardi, Valsad",
-      "year": "2024",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#6f7d55"
-      },
-      "hero": {
-        "src": "",
-        "color": "#6f7d55",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Pardi, Valsad"
-        },
-        {
-          "label": "Typology",
-          "value": "LANDSCAPE"
-        },
-        {
-          "label": "Area",
-          "value": "6,500 SQ.M"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild"
-        ],
-        "Disciplines": [
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-005",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#6f7d55",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-006",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-temple-precinct",
-      "slug": "temple-precinct",
-      "title": "Temple Precinct",
-      "category": "Urban Design",
-      "location": "Somnath, Gujarat",
-      "year": "2023",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#9a8873"
-      },
-      "hero": {
-        "src": "",
-        "color": "#9a8873",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Somnath, Gujarat"
-        },
-        {
-          "label": "Typology",
-          "value": "URBAN DESIGN"
-        },
-        {
-          "label": "Area",
-          "value": "800 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Rooted"
-        ],
-        "Disciplines": [
-          "Urban Design"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-007",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#9a8873",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-008",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-terrace-garden",
-      "slug": "terrace-garden",
-      "title": "Terrace Garden",
-      "category": "Landscape",
-      "location": "Bandra, Mumbai",
-      "year": "2024",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#7f9b6b"
-      },
-      "hero": {
-        "src": "",
-        "color": "#7f9b6b",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Bandra, Mumbai"
-        },
-        {
-          "label": "Typology",
-          "value": "LANDSCAPE"
-        },
-        {
-          "label": "Area",
-          "value": "14 HA"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Entangled"
-        ],
-        "Disciplines": [
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-009",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#7f9b6b",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00a",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-stone-circle-plaza",
-      "slug": "stone-circle-plaza",
-      "title": "Stone Circle Plaza",
-      "category": "Landscape",
-      "location": "Surat, Gujarat",
-      "year": "2023",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#a39a86"
-      },
-      "hero": {
-        "src": "",
-        "color": "#a39a86",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Surat, Gujarat"
-        },
-        {
-          "label": "Typology",
-          "value": "LANDSCAPE"
-        },
-        {
-          "label": "Area",
-          "value": "1200 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild",
-          "Rooted"
-        ],
-        "Disciplines": [
-          "Landscape",
-          "Urban Design"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00b",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#a39a86",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00c",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-riverside-walk",
-      "slug": "riverside-walk",
-      "title": "Riverside Walk",
-      "category": "Urban Design",
-      "location": "Valsad, Gujarat",
-      "year": "2022",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#5f7f6a"
-      },
-      "hero": {
-        "src": "",
-        "color": "#5f7f6a",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Valsad, Gujarat"
-        },
-        {
-          "label": "Typology",
-          "value": "URBAN DESIGN"
-        },
-        {
-          "label": "Area",
-          "value": "2.4 ACRES"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild"
-        ],
-        "Disciplines": [
-          "Urban Design",
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00d",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#5f7f6a",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00e",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-garden-room",
-      "slug": "garden-room",
-      "title": "Garden Room",
+      "id": "p-fort-saint-david-heritage-hotel",
+      "slug": "fort-saint-david-heritage-hotel",
+      "title": "Fort Saint David Heritage hotel",
       "category": "Architecture",
-      "location": "Alibaug",
-      "year": "2023",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#6e8a4e"
-      },
-      "hero": {
-        "src": "",
-        "color": "#6e8a4e",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Alibaug"
-        },
-        {
-          "label": "Typology",
-          "value": "ARCHITECTURE"
-        },
-        {
-          "label": "Area",
-          "value": "6,500 SQ.M"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Entangled"
-        ],
-        "Disciplines": [
-          "Architecture"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00f",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#6e8a4e",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00g",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-hexagon-studio",
-      "slug": "hexagon-studio",
-      "title": "Hexagon Studio",
-      "category": "Interiors",
-      "location": "Lower Parel, Mumbai",
-      "year": "2024",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#c4b49a"
-      },
-      "hero": {
-        "src": "",
-        "color": "#c4b49a",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Lower Parel, Mumbai"
-        },
-        {
-          "label": "Typology",
-          "value": "INTERIORS"
-        },
-        {
-          "label": "Area",
-          "value": "800 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Rooted"
-        ],
-        "Disciplines": [
-          "Interiors"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00h",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#c4b49a",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00i",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-glasshouse-pavilion",
-      "slug": "glasshouse-pavilion",
-      "title": "Glasshouse Pavilion",
-      "category": "Architecture",
-      "location": "Pune",
-      "year": "2025",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#9fb3a6"
-      },
-      "hero": {
-        "src": "",
-        "color": "#9fb3a6",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Pune"
-        },
-        {
-          "label": "Typology",
-          "value": "ARCHITECTURE"
-        },
-        {
-          "label": "Area",
-          "value": "14 HA"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Entangled"
-        ],
-        "Disciplines": [
-          "Architecture",
-          "Product"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00j",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#9fb3a6",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00k",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-paravartan-wetland-journal",
-      "slug": "paravartan-wetland-journal",
-      "title": "Paravartan — Wetland Journal",
-      "category": "Research",
-      "location": "Narmada Estuary",
-      "year": "2024",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#9aa9b3"
-      },
-      "hero": {
-        "src": "",
-        "color": "#9aa9b3",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Narmada Estuary"
-        },
-        {
-          "label": "Typology",
-          "value": "RESEARCH"
-        },
-        {
-          "label": "Area",
-          "value": "1200 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild"
-        ],
-        "Disciplines": [
-          "Research"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00l",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#9aa9b3",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00m",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-lotus-field",
-      "slug": "lotus-field",
-      "title": "Lotus Field",
-      "category": "Research",
-      "location": "Bharuch, Gujarat",
-      "year": "2023",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#7e8f73"
-      },
-      "hero": {
-        "src": "",
-        "color": "#7e8f73",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Bharuch, Gujarat"
-        },
-        {
-          "label": "Typology",
-          "value": "RESEARCH"
-        },
-        {
-          "label": "Area",
-          "value": "2.4 ACRES"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild"
-        ],
-        "Disciplines": [
-          "Research",
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00n",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#7e8f73",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00o",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-teak-cabinet",
-      "slug": "teak-cabinet",
-      "title": "Teak Cabinet",
-      "category": "Product",
-      "location": "Studio edition",
-      "year": "2025",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#8b5e3c"
-      },
-      "hero": {
-        "src": "",
-        "color": "#8b5e3c",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Studio edition"
-        },
-        {
-          "label": "Typology",
-          "value": "PRODUCT"
-        },
-        {
-          "label": "Area",
-          "value": "6,500 SQ.M"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Rooted"
-        ],
-        "Disciplines": [
-          "Product"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00p",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#8b5e3c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00q",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-interpretation-trail",
-      "slug": "interpretation-trail",
-      "title": "Interpretation Trail",
-      "category": "Urban Design",
-      "location": "Daman",
-      "year": "2024",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#b4a37f"
-      },
-      "hero": {
-        "src": "",
-        "color": "#b4a37f",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Daman"
-        },
-        {
-          "label": "Typology",
-          "value": "URBAN DESIGN"
-        },
-        {
-          "label": "Area",
-          "value": "800 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Entangled"
-        ],
-        "Disciplines": [
-          "Urban Design",
-          "Research"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00r",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b4a37f",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00s",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-forest-path",
-      "slug": "forest-path",
-      "title": "Forest Path",
-      "category": "Landscape",
-      "location": "Dharampur",
-      "year": "2022",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#5c6b45"
-      },
-      "hero": {
-        "src": "",
-        "color": "#5c6b45",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Dharampur"
-        },
-        {
-          "label": "Typology",
-          "value": "LANDSCAPE"
-        },
-        {
-          "label": "Area",
-          "value": "14 HA"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild"
-        ],
-        "Disciplines": [
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00t",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#5c6b45",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00u",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-roof-detail-study",
-      "slug": "roof-detail-study",
-      "title": "Roof Detail Study",
-      "category": "Architecture",
-      "location": "Valsad",
-      "year": "2023",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#bdbdb5"
-      },
-      "hero": {
-        "src": "",
-        "color": "#bdbdb5",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Valsad"
-        },
-        {
-          "label": "Typology",
-          "value": "ARCHITECTURE"
-        },
-        {
-          "label": "Area",
-          "value": "1200 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Rooted"
-        ],
-        "Disciplines": [
-          "Architecture"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00v",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#bdbdb5",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-00w",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-laterite-house",
-      "slug": "laterite-house",
-      "title": "Laterite House",
-      "category": "Architecture",
-      "location": "Goa",
-      "year": "2024",
+      "location": "",
+      "year": "",
       "subtitle": "",
       "hidden": false,
       "tile": {
@@ -2166,7 +1603,7 @@
       "meta": [
         {
           "label": "Location",
-          "value": "Goa"
+          "value": ""
         },
         {
           "label": "Typology",
@@ -2174,7 +1611,7 @@
         },
         {
           "label": "Area",
-          "value": "2.4 ACRES"
+          "value": ""
         }
       ],
       "tags": {
@@ -2239,205 +1676,12 @@
       ]
     },
     {
-      "id": "p-monsoon-garden",
-      "slug": "monsoon-garden",
-      "title": "Monsoon Garden",
-      "category": "Landscape",
-      "location": "Lonavala",
-      "year": "2025",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#6a8f72"
-      },
-      "hero": {
-        "src": "",
-        "color": "#6a8f72",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Lonavala"
-        },
-        {
-          "label": "Typology",
-          "value": "LANDSCAPE"
-        },
-        {
-          "label": "Area",
-          "value": "6,500 SQ.M"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild",
-          "Entangled"
-        ],
-        "Disciplines": [
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-00z",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#6a8f72",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-010",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-coastal-grove",
-      "slug": "coastal-grove",
-      "title": "Coastal Grove",
-      "category": "Landscape",
-      "location": "Tithal Beach",
-      "year": "2023",
-      "subtitle": "",
-      "hidden": false,
-      "tile": {
-        "w": 1,
-        "h": 1
-      },
-      "thumb": {
-        "src": "",
-        "color": "#87a08a"
-      },
-      "hero": {
-        "src": "",
-        "color": "#87a08a",
-        "ratio": "3:2"
-      },
-      "meta": [
-        {
-          "label": "Location",
-          "value": "Tithal Beach"
-        },
-        {
-          "label": "Typology",
-          "value": "LANDSCAPE"
-        },
-        {
-          "label": "Area",
-          "value": "800 SQ.FT"
-        }
-      ],
-      "tags": {
-        "Typology": [
-          "Wild"
-        ],
-        "Disciplines": [
-          "Landscape"
-        ]
-      },
-      "blocks": [
-        {
-          "id": "b-011",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 4,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#87a08a",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#c9b79c",
-              "ratio": "2:3"
-            },
-            {
-              "src": "",
-              "color": "#8d99ae",
-              "ratio": "2:3"
-            }
-          ]
-        },
-        {
-          "id": "b-012",
-          "type": "images",
-          "heading": "Heading",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-          "textPos": "left",
-          "textWidth": 3,
-          "layout": "row",
-          "gap": 10,
-          "images": [
-            {
-              "src": "",
-              "color": "#b08968",
-              "ratio": "5:3.5"
-            },
-            {
-              "src": "",
-              "color": "#a5a58d",
-              "ratio": "5:3.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-seed-library",
-      "slug": "seed-library",
-      "title": "Seed Library",
+      "id": "p-paravartan-wetland-journal",
+      "slug": "paravartan-wetland-journal",
+      "title": "Paravartan Wetland Journal",
       "category": "Research",
-      "location": "Pardi",
-      "year": "2025",
+      "location": "",
+      "year": "",
       "subtitle": "",
       "hidden": false,
       "tile": {
@@ -2446,17 +1690,17 @@
       },
       "thumb": {
         "src": "",
-        "color": "#c2a86e"
+        "color": "#9aa9b3"
       },
       "hero": {
         "src": "",
-        "color": "#c2a86e",
+        "color": "#9aa9b3",
         "ratio": "3:2"
       },
       "meta": [
         {
           "label": "Location",
-          "value": "Pardi"
+          "value": ""
         },
         {
           "label": "Typology",
@@ -2464,21 +1708,20 @@
         },
         {
           "label": "Area",
-          "value": "14 HA"
+          "value": ""
         }
       ],
       "tags": {
         "Typology": [
-          "Entangled"
+          "Wild"
         ],
         "Disciplines": [
-          "Research",
-          "Product"
+          "Research"
         ]
       },
       "blocks": [
         {
-          "id": "b-013",
+          "id": "b-00l",
           "type": "images",
           "heading": "Heading",
           "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
@@ -2489,7 +1732,7 @@
           "images": [
             {
               "src": "",
-              "color": "#c2a86e",
+              "color": "#9aa9b3",
               "ratio": "2:3"
             },
             {
@@ -2505,7 +1748,7 @@
           ]
         },
         {
-          "id": "b-014",
+          "id": "b-00m",
           "type": "images",
           "heading": "Heading",
           "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
