@@ -94,6 +94,10 @@ window.ARANYA_CONTENT = {
             "Product",
             "Research"
           ]
+        },
+        {
+          "name": "New group",
+          "tags": []
         }
       ]
     },
@@ -108,31 +112,9 @@ window.ARANYA_CONTENT = {
               "id": "b-01e",
               "type": "text",
               "style": "lead",
-              "body": "aranyā is a landscape, urban and architectural design studio rooted in ecological sensitivity — creating context-responsive spaces that foster community, resilience and harmonious coexistence.",
+              "body": "Aranya is a young, rural design and research studio working at the intersection of landscape architecture, architecture, art, research and ecology. We approach design as a collaborative process, shaped by relationships between people, places and living systems, with co-designers, co-makers and co-habitants contributing to how spaces are imagined and inhabited.\n\nWe believe in a beauty that emerges from ecological processes, exploring the continuities between the built and unbuilt, inside and outside, natural and artificial. Our work is informed by research and advocacy around rural socio-hydrological resilience, indigenous wild food and foraging networks, and public spaces in indigenous rural contexts.\n\nPartly based in orchards and rural farmlands, our studio uses its proximity to the land as a space for experimentation in farming, rewilding, afforestation, climate-resilient design, and new construction practices and materials. Through these explorations, we seek to support ecological relationships and rural futures.",
               "column": "full",
               "span": 12
-            },
-            {
-              "id": "b-01f",
-              "type": "images",
-              "heading": "The studio",
-              "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
-              "textPos": "left",
-              "textWidth": 4,
-              "layout": "row",
-              "gap": 10,
-              "images": [
-                {
-                  "src": "",
-                  "color": "#a5a58d",
-                  "ratio": "4:3"
-                },
-                {
-                  "src": "",
-                  "color": "#6b705c",
-                  "ratio": "3:4"
-                }
-              ]
             }
           ]
         },
@@ -140,14 +122,6 @@ window.ARANYA_CONTENT = {
           "id": "ethos",
           "label": "Ethos",
           "blocks": [
-            {
-              "id": "b-01g",
-              "type": "text",
-              "style": "lead",
-              "body": "We see landscapes as living systems. Our work begins with listening to a place — its ecology, its people and its histories — and grows from there.",
-              "column": "full",
-              "span": 12
-            },
             {
               "id": "b-01h",
               "type": "cards",
@@ -199,60 +173,6 @@ window.ARANYA_CONTENT = {
               "column": "full",
               "span": 12,
               "body": "At aranya, the process of shaping a landscape begins with listening to the place. We observe its natural systems, cultural contexts and the relationships between people and their environment. Through research, dialogue and collaboration, we uncover possibilities that inform a shared vision. Ideas gradually take shape through spatial exploration, material choices and ecological strategies, evolving into thoughtful design interventions. Working alongside consultants, craftspeople and communities, we translate these ideas into built environments. Yet, our work does not end with construction. We see landscapes as living, changing systems that continue to grow, adapt and evolve with time."
-            },
-            {
-              "id": "b-01j",
-              "type": "process",
-              "steps": [
-                {
-                  "label": "Measure and\nAnalyze",
-                  "icon": {
-                    "src": "",
-                    "color": "#e4e8dc",
-                    "ratio": "4:3"
-                  }
-                },
-                {
-                  "label": "Explore and\nConceptualize",
-                  "icon": {
-                    "src": "",
-                    "color": "#dfe4d4",
-                    "ratio": "4:3"
-                  }
-                },
-                {
-                  "label": "Imagine and\nDesign",
-                  "icon": {
-                    "src": "",
-                    "color": "#e6eadf",
-                    "ratio": "4:3"
-                  }
-                },
-                {
-                  "label": "Details and\nStructure",
-                  "icon": {
-                    "src": "",
-                    "color": "#e2e2dc",
-                    "ratio": "4:3"
-                  }
-                },
-                {
-                  "label": "Build and\nGrow",
-                  "icon": {
-                    "src": "",
-                    "color": "#e4e6de",
-                    "ratio": "4:3"
-                  }
-                },
-                {
-                  "label": "Nurture and\nMonitor",
-                  "icon": {
-                    "src": "",
-                    "color": "#dde4d2",
-                    "ratio": "4:3"
-                  }
-                }
-              ]
             },
             {
               "id": "b-01k",
